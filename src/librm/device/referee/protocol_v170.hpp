@@ -62,6 +62,11 @@ struct RefereeCmdId<RefereeRevision::kV170> {
   constexpr static u16 kRemoteControl = 0x304;  // 图传链路
 };
 
+template <>
+struct RefereeFrameMaxLen<RefereeRevision::kV170> {
+  static constexpr usize value = 128;
+};
+
 #pragma pack(push, 1)
 
 template <>

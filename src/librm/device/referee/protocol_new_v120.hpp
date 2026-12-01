@@ -75,6 +75,11 @@ struct RefereeCmdId<RefereeRevision::kNewV120> {
   constexpr static u16 kRadar5 = 0xa06;                // 雷达标记对方干扰波密钥
 };
 
+template <>
+struct RefereeFrameMaxLen<RefereeRevision::kNewV120> {
+  static constexpr usize value = 384;  ///< 容纳 0x0310 的 300 字节数据段
+};
+
 #pragma pack(push, 1)
 
 template <>
