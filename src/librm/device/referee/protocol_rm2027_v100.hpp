@@ -1,5 +1,5 @@
 /*
-  Copyright (c) 2025 XDU-IRobot
+  Copyright (c) 2026 XDU-IRobot
 
   Permission is hereby granted, free of charge, to any person obtaining a copy
   of this software and associated documentation files (the "Software"), to deal
@@ -77,6 +77,11 @@ struct RefereeInteractionSubCmdId2027 {
   constexpr static u16 kRadarCmd = 0x0121;
   constexpr static u16 kRobotDataFirst = 0x0200;
   constexpr static u16 kRobotDataLast = 0x02ff;
+};
+
+template <>
+struct RefereeFrameMaxLen<RefereeRevision::kRm2027V100> {
+  static constexpr usize value = 384;  ///< 容纳 0x0310 的 300 字节数据段
 };
 
 #pragma pack(push, 1)
@@ -221,7 +226,7 @@ struct RefereeProtocol<RefereeRevision::kRm2027V100> {
     u16 fortify_center_x;
     u16 fortify_center_y;
   } radar_cmd;
-  // 表 1-39：上行数据定义，供发送组包使用，不要求机器人接收解码器扩容。
+  // 表 1-39：机器人->自定义终端上行数据
   struct {
     u8 data[300];
   } robot_custom_data_2;
@@ -352,8 +357,8 @@ struct RefereeProtocol<RefereeRevision::kRm2027V100> {
   struct {
     u8 password[6];  // ASCII 字母或数字，不含字符串结束符
   } radar_password;
-  /// @brief 本地接收元数据：0x0301 数据段长度（含交互头），不是线上协议字段。
-  u16 robot_interaction_payload_length{};
+  
+  u16 robot_interaction_payload_length{}; ///< 记录robot_interaction数据段长度，供应用层用来解读内容。
 };
 
 #pragma pack(pop)
@@ -399,9 +404,8 @@ struct RefereeProtocolMemoryMap<RefereeRevision::kRm2027V100> {
 };
 
 namespace detail {
-// 复用命令映射表过滤未知命令；0x0301 的实际长度供上层转发使用。
-inline bool ValidateRefereePayload(RefereeProtocol<RefereeRevision::kRm2027V100> &buffer, u16 cmd_id, usize length) {
-  if (RefereeProtocolMemoryMap<RefereeRevision::kRm2027V100>::map.count(cmd_id) == 0) return false;
+// 记录robot_interaction数据段长度，供应用层用来解读内容。
+inline bool ValidatePayload(RefereeProtocol<RefereeRevision::kRm2027V100> &buffer, u16 cmd_id, usize length) {
   if (cmd_id == RefereeCmdId<RefereeRevision::kRm2027V100>::kRobotInteraction) {
     if (length < 6 || length > sizeof(buffer.robot_interaction)) return false;
     buffer.robot_interaction_payload_length = static_cast<u16>(length);

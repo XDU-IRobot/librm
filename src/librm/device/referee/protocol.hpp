@@ -33,7 +33,6 @@
 namespace rm::device {
 
 constexpr u8 kRefProtocolHeaderSof = 0xa5;
-constexpr int kRefProtocolFrameMaxLen = 128;
 constexpr int kRefProtocolHeaderLen = 5;
 constexpr int kRefProtocolCmdIdLen = 2;
 constexpr int kRefProtocolCrc16Len = 2;
@@ -49,6 +48,12 @@ enum class RefereeRevision {
   kNewV120,
   kRm2027V100,  ///< 2027 高校系列赛通信协议 V1.0.0, 2026-10-29
 };
+
+/**
+ * @brief 接收帧长上限（含帧头和校验位），各协议版本必须为自身显式特化
+ */
+template <RefereeRevision revision>
+struct RefereeFrameMaxLen {};
 
 /**
  * @brief 裁判系统协议命令码
