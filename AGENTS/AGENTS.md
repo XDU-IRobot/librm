@@ -66,4 +66,4 @@ rm::device::  — 设备驱动（电机、传感器、遥控、裁判系统）
 rm::modules:: — 算法模块（PID、AHRS、运动学、滤波器…）
 ```
 
-`device/stm32/` 下的驱动直接操作 CubeMX 生成的 HAL 句柄（目前是 BMI088、IST8310），不提供跨平台抽象，只在 STM32 构建里编译。跨平台设备统一放在 `device/portable/`。
+`device/stm32/` 下的驱动直接操作 CubeMX 生成的 HAL 句柄（目前是 BMI088、IST8310、WS2812Led），不提供跨平台抽象，只在 STM32 构建里编译。跨平台设备统一放在 `device/portable/`。

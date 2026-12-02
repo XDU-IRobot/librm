@@ -40,6 +40,9 @@
 #include "librm/hal/gpio.hpp"
 #include "librm/hal/serial.hpp"
 #include "librm/hal/timer.hpp"
+#if defined(LIBRM_PLATFORM_STM32)
+#include "librm/hal/stm32/reboot.hpp"
+#endif
 /****************/
 
 /******** PORTABLE DEVICE DRIVERS ********/
@@ -71,6 +74,7 @@
 /******** STM32-ONLY DEVICE DRIVERS ********/
 #include "librm/device/stm32/bmi088.hpp"
 #include "librm/device/stm32/ist8310.hpp"
+#include "librm/device/stm32/ws2812.hpp"
 /****************/
 #endif
 
