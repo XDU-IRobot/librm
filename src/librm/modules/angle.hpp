@@ -30,7 +30,7 @@
 
 #include <cmath>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 

@@ -31,7 +31,7 @@
 #include "librm/hal/stm32/hal.hpp"
 #if defined(HAL_CAN_MODULE_ENABLED)
 
-#include "librm/core/traits.hpp"
+#include "librm/traits.hpp"
 #include "librm/hal/can_interface.hpp"
 
 namespace rm::hal::stm32 {

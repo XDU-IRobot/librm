@@ -30,7 +30,7 @@
 
 #include <Eigen/Core>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/modules/ahrs/ahrs_interface.hpp"
 
 namespace rm::modules {

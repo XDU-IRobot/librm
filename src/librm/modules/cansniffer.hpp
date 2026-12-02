@@ -36,7 +36,7 @@
 
 #include <etl/vector.h>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/hal/can_interface.hpp"
 
 namespace rm::modules {

@@ -30,7 +30,7 @@
 
 #include <array>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/modules/sequence_player.hpp"
 
 namespace rm::modules {

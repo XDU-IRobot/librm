@@ -113,7 +113,7 @@ while (true) {
     pid.Update(target_rpm, motor.rpm());            // 速度闭环
     motor.SetCurrent(pid.out());                    // 电流输出
     rm::device::DjiMotorBase::SendCommand();        // 发送 CAN 帧
-    rm::core::SleepMs(1);
+    rm::SleepMs(1);
 }
 ```
 

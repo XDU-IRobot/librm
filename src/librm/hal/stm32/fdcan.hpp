@@ -31,9 +31,9 @@
 #include "librm/hal/stm32/hal.hpp"
 #if defined(HAL_FDCAN_MODULE_ENABLED)
 
-#include "librm/core/traits.hpp"
+#include "librm/traits.hpp"
 #include "librm/hal/can_interface.hpp"
-#include "librm/device/can_device.hpp"
+#include "librm/device/portable/can_device.hpp"
 
 namespace rm::hal::stm32 {
 

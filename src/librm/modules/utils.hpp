@@ -28,7 +28,7 @@
 #ifndef LIBRM_MODULES_UTILS_HPP
 #define LIBRM_MODULES_UTILS_HPP
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 #include <Eigen/Geometry>
 

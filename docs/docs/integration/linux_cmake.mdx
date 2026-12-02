@@ -1,5 +1,14 @@
 # Linux (CMake)
 
+:::note
+考虑到部分不会出现的应用场景（比如在Linux电脑上直接驱动BMI088、IST8310这种SPI、I2C设备），librm里有部分设备驱动为STM32-only，直接操作STM32 HAL或寄存器，不提供跨平台抽象，在Linux平台上不可用：
+
+- `rm::device::BMI088`
+- `rm::device::IST8310`
+
+它们位于 `src/librm/device/stm32/`。其余设备通过 `hal/*_interface.hpp` 与平台解耦，在 Linux 上可以正常使用。
+:::
+
 ## 安装依赖
 
 安装 boost::asio 和 libgpiod：

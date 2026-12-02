@@ -35,8 +35,8 @@
 
 #include <etl/delegate.h>
 
-#include "librm/core/traits.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/traits.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/hal/timer_interface.hpp"
 
 namespace rm::hal::stm32 {

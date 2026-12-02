@@ -30,7 +30,7 @@
 #include "librm/hal/stm32/hal.hpp"
 #if defined(HAL_GPIO_MODULE_ENABLED)
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/hal/gpio_interface.hpp"
 
 namespace rm::hal::stm32 {

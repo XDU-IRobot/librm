@@ -28,7 +28,7 @@
 #ifndef LIBRM_HAL_CAN_INTERFACE_HPP
 #define LIBRM_HAL_CAN_INTERFACE_HPP
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 #include <array>
 #include <cstddef>

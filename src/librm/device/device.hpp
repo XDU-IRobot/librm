@@ -36,8 +36,8 @@
 #include <etl/delegate.h>
 #include <etl/string.h>
 
-#include "librm/core/exception.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/exception.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::device {
 

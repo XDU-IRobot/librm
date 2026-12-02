@@ -33,8 +33,8 @@
 #include <array>
 #include <cmath>
 
-#include "librm/core/exception.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/exception.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 

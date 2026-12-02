@@ -31,7 +31,7 @@
 #include <array>
 #include <limits>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 

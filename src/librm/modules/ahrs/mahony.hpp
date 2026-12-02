@@ -28,7 +28,7 @@
 #ifndef LIBRM_MODULES_AHRS_MAHONY_HPP
 #define LIBRM_MODULES_AHRS_MAHONY_HPP
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/modules/ahrs/ahrs_interface.hpp"
 
 namespace rm::modules {

@@ -29,46 +29,50 @@
 #define LIBRM_HPP
 
 /******** CORE ********/
-#include "librm/core/thread_pool.hpp"
-#include "librm/core/typedefs.hpp"
-#include "librm/core/exception.hpp"
-#include "librm/core/time.hpp"
+#include "librm/thread_pool.hpp"
+#include "librm/typedefs.hpp"
+#include "librm/exception.hpp"
+#include "librm/time.hpp"
 /****************/
 
 /******** HAL ********/
 #include "librm/hal/can.hpp"
 #include "librm/hal/gpio.hpp"
 #include "librm/hal/serial.hpp"
-#include "librm/hal/spi.hpp"
 #include "librm/hal/timer.hpp"
 /****************/
 
-/******** DEVICE ********/
+/******** PORTABLE DEVICE DRIVERS ********/
 #include "librm/device/device.hpp"
-#include "librm/device/can_device.hpp"
-#include "librm/device/actuator/directdrive_motor.hpp"
-#include "librm/device/actuator/dji_motor.hpp"
-#include "librm/device/actuator/dm_motor.hpp"
-#include "librm/device/actuator/ht04_motor.hpp"
-#include "librm/device/actuator/unitree_motor.hpp"
-#include "librm/device/actuator/go8010_motor.hpp"
-#include "librm/device/actuator/lk_motor.hpp"
-#include "librm/device/actuator/zdt_stepper.hpp"
-#include "librm/device/actuator/hiwonder_servo.hpp"
-#include "librm/device/referee/referee.hpp"
-#include "librm/device/remote/dr16.hpp"
-#include "librm/device/remote/sbus.hpp"
-#include "librm/device/remote/vt03.hpp"
-#include "librm/device/sensor/bmi088.hpp"
-#include "librm/device/sensor/hipnuc_imu.hpp"
-#include "librm/device/sensor/hipnuc_imu_can.hpp"
-#include "librm/device/sensor/ist8310.hpp"
-#include "librm/device/sensor/jy_me02_can.hpp"
-#include "librm/device/sensor/stp23l.hpp"
-#include "librm/device/sensor/znsv6t1.hpp"
-#include "librm/device/supercap/supercap.hpp"
-#include "librm/device/supercap/gk_supercap.hpp"
+#include "librm/device/portable/can_device.hpp"
+#include "librm/device/portable/directdrive_motor.hpp"
+#include "librm/device/portable/dji_motor.hpp"
+#include "librm/device/portable/dm_motor.hpp"
+#include "librm/device/portable/ht04_motor.hpp"
+#include "librm/device/portable/unitree_motor.hpp"
+#include "librm/device/portable/go8010_motor.hpp"
+#include "librm/device/portable/lk_motor.hpp"
+#include "librm/device/portable/zdt_stepper.hpp"
+#include "librm/device/portable/hiwonder_servo.hpp"
+#include "librm/device/portable/referee/referee.hpp"
+#include "librm/device/portable/dr16.hpp"
+#include "librm/device/portable/sbus.hpp"
+#include "librm/device/portable/vt03.hpp"
+#include "librm/device/portable/hipnuc_imu.hpp"
+#include "librm/device/portable/hipnuc_imu_can.hpp"
+#include "librm/device/portable/jy_me02_can.hpp"
+#include "librm/device/portable/stp23l.hpp"
+#include "librm/device/portable/znsv6t1.hpp"
+#include "librm/device/portable/supercap.hpp"
+#include "librm/device/portable/gk_supercap.hpp"
 /****************/
+
+#if defined(LIBRM_PLATFORM_STM32)
+/******** STM32-ONLY DEVICE DRIVERS ********/
+#include "librm/device/stm32/bmi088.hpp"
+#include "librm/device/stm32/ist8310.hpp"
+/****************/
+#endif
 
 /******** MODULES ********/
 #include "librm/modules/ahrs/mahony.hpp"

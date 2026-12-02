@@ -36,7 +36,7 @@
 #include <etl/unordered_map.h>
 #include <rpc_core/connection.hpp>
 
-#include "librm/device/can_device.hpp"
+#include "librm/device/portable/can_device.hpp"
 
 namespace rm::modules {
 /**

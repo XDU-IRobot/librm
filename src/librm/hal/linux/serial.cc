@@ -29,7 +29,7 @@
 
 #include <etl/span.h>
 
-#include "librm/core/exception.hpp"
+#include "librm/exception.hpp"
 
 namespace rm::hal::linux_ {
 

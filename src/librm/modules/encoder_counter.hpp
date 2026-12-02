@@ -28,7 +28,7 @@
 #ifndef LIBRM_MODULES_ENCODER_COUNTER_HPP
 #define LIBRM_MODULES_ENCODER_COUNTER_HPP
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 

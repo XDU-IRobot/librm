@@ -30,7 +30,7 @@
 #include <algorithm>
 #include <cmath>
 
-#include "librm/core/exception.hpp"
+#include "librm/exception.hpp"
 #include "librm/modules/utils.hpp"
 
 namespace rm::modules {
