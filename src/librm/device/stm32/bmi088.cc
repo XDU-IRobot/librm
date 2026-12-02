@@ -274,8 +274,7 @@ struct InitOp {
 constexpr InitOp kAccelInitSequence[] = {
     {BMI088_ACC_PWR_CTRL, BMI088_ACC_ENABLE_ACC_ON, BMI088Status::ACC_PWR_CTRL_ERROR},
     {BMI088_ACC_PWR_CONF, BMI088_ACC_PWR_ACTIVE_MODE, BMI088Status::ACC_PWR_CONF_ERROR},
-    {BMI088_ACC_CONF, BMI088_ACC_NORMAL | BMI088_ACC_800_HZ | BMI088_ACC_CONF_MUST_Set,
-     BMI088Status::ACC_CONF_ERROR},
+    {BMI088_ACC_CONF, BMI088_ACC_NORMAL | BMI088_ACC_800_HZ | BMI088_ACC_CONF_MUST_Set, BMI088Status::ACC_CONF_ERROR},
     {BMI088_ACC_RANGE, BMI088_ACC_RANGE_3G, BMI088Status::ACC_RANGE_ERROR},
     {BMI088_INT1_IO_CTRL, BMI088_ACC_INT1_IO_ENABLE | BMI088_ACC_INT1_GPIO_PP | BMI088_ACC_INT1_GPIO_LOW,
      BMI088Status::INT1_IO_CTRL_ERROR},
@@ -305,8 +304,7 @@ constexpr InitOp kGyroInitSequence[] = {
  */
 BMI088::BMI088(SPI_HandleTypeDef &hspi, GPIO_TypeDef *cs1_accel_gpio_port, u16 cs1_accel_pin,
                GPIO_TypeDef *cs1_gyro_gpio_port, u16 cs1_gyro_pin)
-    : accel_port_{&hspi, cs1_accel_gpio_port, cs1_accel_pin},
-      gyro_port_{&hspi, cs1_gyro_gpio_port, cs1_gyro_pin} {
+    : accel_port_{&hspi, cs1_accel_gpio_port, cs1_accel_pin}, gyro_port_{&hspi, cs1_gyro_gpio_port, cs1_gyro_pin} {
   HAL_GPIO_WritePin(accel_port_.cs_port, accel_port_.cs_pin, GPIO_PIN_SET);
   HAL_GPIO_WritePin(gyro_port_.cs_port, gyro_port_.cs_pin, GPIO_PIN_SET);
   this->InitGyroscope();
