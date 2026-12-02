@@ -11,6 +11,8 @@ librm 支持以下裁判系统串口协议版本：
 | V1.6.4 | `RefereeRevision::kV164` | 2024-07-15 |
 | V1.7.0 | `RefereeRevision::kV170` | 2024-12-25 |
 | 新通信协议 V1.1.0 | `RefereeRevision::kNewV110` | 2025-12-17 |
+| 新通信协议 V1.2.0 | `RefereeRevision::kNewV120` | 2026-02-09 |
+| 2027 高校系列赛 V1.0.0 | `RefereeRevision::kRm2027V100` | 2026-10-29 |
 
 ## 基本使用
 
@@ -318,4 +320,5 @@ using RxCallback = std::function<void(u16 cmd_id, u8 seq)>;
 :::tip
 - `Referee` 类设计为与硬件平台解耦，需要用户自行实现串口接收并调用 `operator<<`
 - 回调函数会在数据包 CRC 校验通过后同步执行，注意不要在回调中执行耗时操作
+- 未知命令码的帧会被直接丢弃。
 :::
