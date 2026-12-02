@@ -86,6 +86,7 @@
 #include "librm/modules/buzzer_controller.hpp"
 #include "librm/modules/cansniffer.hpp"
 #include "librm/modules/chassis_fkik.hpp"
+#include "librm/modules/cli/cli.hpp"
 #include "librm/modules/crc.hpp"
 #include "librm/modules/dsp_filters.hpp"
 #include "librm/modules/encoder_counter.hpp"

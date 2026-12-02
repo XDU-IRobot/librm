@@ -1,0 +1,215 @@
+import cliDemo from "./assets/cli.gif";
+
+# 命令行交互终端 (CLI)
+
+`Cli` 模块是基于第三方库 [embedded-cli](https://github.com/funbiscuit/embedded-cli) 开发的一个交互式命令行。
+
+功能为在串口上打开一个命令行，支持历史命令（上下方向键）、Tab 自动补全和 `help` 帮助查询。结合无线调试器上的串口使用，可以在调车时方便地进行各种调试和排查：
+
+<figure style={{ margin: "1rem 0" }}>
+  <img
+    src={cliDemo}
+    alt="串口终端中的 CLI 交互演示"
+    style={{
+      display: "block",
+      width: "100%",
+      maxWidth: "720px",
+      height: "auto",
+      margin: "0 auto",
+      borderRadius: "8px",
+    }}
+  />
+</figure>
+
+## 基本用法
+
+```cpp
+#include <librm.hpp>
+
+// 1. 准备异步串口（STM32 示例：UART7，异步接收开 DMA）
+rm::hal::Serial<100> cli_serial{huart7, false, true};
+
+// 2. 准备业务对象与对应的内置命令程序
+rm::device::DeviceManager<10> device_manager;
+rm::modules::DeviceCliProgram device_program{device_manager};
+
+// 3. 创建 Cli 实例（默认 CliBufferSize = 1024，TxBufferSize = 4096）
+rm::modules::Cli cli{cli_serial};
+
+void Init() {
+  cli_serial.Start();  // 启动串口异步接收
+
+  cli.Init();
+  cli.RegisterProgram("device", &device_program);
+}
+
+void MainLoop() {
+  // 在主循环（非中断上下文）周期调用，处理输入并把输出分批推给串口
+  cli.Process();
+}
+```
+
+串口助手连接对应串口后就可以操作命令行了，输入 `help` 可以看到已注册的命令列表，输入 `help <命令名>` 查看该命令的用法说明。
+
+:::danger 生命周期要求
+`Cli` 只保存串口指针和各命令对象的指针，不做拷贝。串口对象、命令名字符串以及传入 `RegisterProgram()` 的 `CliProgramInterface` 对象生命周期都必须长于 `Cli` 实例（通常定义为全局或 `static` 对象）。
+:::
+
+## 内置命令程序
+
+librm 内置了几个常用的调试命令程序，直接绑定到工程已有的 `DeviceManager`、`Can` 等等对象上就能在串口终端里查设备在线状态、观察 CAN 帧或手动发帧。
+
+### `DeviceCliProgram`：设备状态查询
+
+接管一个 [`DeviceManager`](./device-status-monitor.mdx) 对象，提供两个子命令：
+
+- `summary`：原样输出 `DeviceManager::GetSummaryString()` 的摘要字符串。
+- `list`：打印表格，列出管理器中所有设备的名称（`NAME`）、在线状态（`STATUS`）、最近一次心跳时间戳（`LAST_SEEN(ms)`，从未收到过心跳显示 `-`）以及 `UUID`。
+
+```cpp
+rm::device::DeviceManager<30> devman_all;
+// ... 向 devman_all 添加各电机、传感器、遥控器 ...
+
+rm::modules::DeviceCliProgram device_program{devman_all};
+cli.RegisterProgram("device", &device_program);
+```
+
+:::note
+`DeviceCliProgram` 只读取 `DeviceManager` 里已有的状态，不会替应用调用 `DeviceManager::Update()`，`Update()` 仍然应该由应用的任务周期驱动。
+:::
+
+### `CanSnifferCliProgram`：CAN 总线频率统计
+
+接管一个 [`CanSniffer`](./can-sniffer.mdx) 对象，在终端里查看总线上各标准帧 ID 的统计数据：
+
+- `list`：按 ID 升序打印所有出现过的报文表格，包含 `ID`、`DLC`、累计帧数 `COUNT`、平均频率 `AVG(Hz)` 和频率标准差 `DEV(Hz)`。
+- `id <can_id>`：查看单个 ID 的详细统计（额外显示经典帧 / FD 帧类型）。`<can_id>` 支持十进制（如 `513`）和 `0x` 前缀的十六进制（如 `0x201`）。
+
+```cpp
+rm::hal::Can can{hfdcan1};
+rm::modules::CanSniffer<> can_sniffer{can};
+rm::modules::CanSnifferCliProgram cansniffer_program{can_sniffer};
+
+// 初始化阶段注册命令
+cli.RegisterProgram("cansniffer", &cansniffer_program);
+
+// 低频任务里周期归并收到的报文（例如 50 Hz）
+can_sniffer.Update();
+```
+
+:::note
+同样地，`CanSnifferCliProgram` 只读取统计快照，应用仍需在非中断上下文周期调用 `can_sniffer.Update()`。
+:::
+
+### `CanSendCliProgram`：手动发送 CAN 帧
+
+绑定到任意 `hal::CanInterface`（包括普通 `Can` 和 [`ThrottledCan`](./throttled-can.mdx)），在终端里直接往总线上发一帧报文：
+
+```text
+cansend <can_id> <byte> [byte...]
+```
+
+- `<can_id>`：标准帧 ID（`0`～`0x7FF`），支持十进制或 `0x` 开头的十六进制。
+- `<byte>`：数据字节，固定按十六进制解析（无需写 `0x`，例如 `11 22 AA`）。
+- 数据长度必须是合法的 CAN / CAN FD DLC 长度（0～8、12、16、20、24、32、48、64 字节）；长度不超过 8 字节时按经典 CAN 帧发送，超过 8 字节自动标记为 CAN FD 帧。
+
+```cpp
+rm::modules::CanSendCliProgram cansend_program{can};
+cli.RegisterProgram("cansend", &cansend_program);
+```
+
+终端用法示例：
+
+```text
+> cansend 0x200 00 00 00 00 00 00 00 00
+sent
+> cansend 0x101 01 02 03 04 05 06 07 08 09 0A 0B 0C
+sent
+```
+
+如果底层传入的是 `ThrottledCan`，`cansend` 调用 `Write()` 只会把报文压入发送队列，实际发出仍依赖主循环里的 `can.Process()`。
+
+## 编写自定义命令
+
+调车时若有需要频繁操作，但绑到遥控器上又不合适的调试动作（例如车上有一大堆电机时不时需要设零点），可以写一个自定义命令程序注册到 `Cli`，在终端里直接调用。
+
+像 `device`、`cansniffer` 这种命令被称为一个 "程序"/"Program"，只要继承 `rm::modules::CliProgramInterface`，实现 `operator()` 和 `help()` 即可注册到 `Cli`：
+
+```cpp
+#include <cstring>
+#include <librm.hpp>
+
+class RebootProgram : public rm::modules::CliProgramInterface {
+ public:
+  void operator()(EmbeddedCli *cli, char *args) override {
+    (void)cli;
+    (void)args;
+    rm::hal::stm32::Reboot();
+  }
+
+  [[nodiscard]] const char *help() const override { return "Reboot MCU."; }
+};
+
+class SetZeroProgram : public rm::modules::CliProgramInterface {
+ public:
+  explicit SetZeroProgram(rm::device::DmMotor<rm::device::DmMotorControlMode::kMit> &motor)
+      : motor_(&motor) {}
+
+  void operator()(EmbeddedCli *cli, char *args) override {
+    // args 已经由 embedded_cli 切分好，下标从 1 开始取第 1 个参数（不含命令名本身）
+    const char *confirm = embeddedCliGetToken(args, 1);
+    if (confirm == nullptr || std::strcmp(confirm, "-y") != 0) {
+      embeddedCliPrint(cli, "Usage: setzero -y");
+      return;
+    }
+    motor_->SendInstruction(rm::device::DmMotorInstructions::kSetZeroPosition);
+    embeddedCliPrint(cli, "zero position saved");
+  }
+
+  [[nodiscard]] const char *help() const override { return "Set motor zero. Usage: setzero -y"; }
+
+ private:
+  rm::device::DmMotor<rm::device::DmMotorControlMode::kMit> *motor_;
+};
+
+RebootProgram reboot_program;
+SetZeroProgram setzero_program{joint_motor};
+
+// 注册
+cli.RegisterProgram("reboot", &reboot_program);
+cli.RegisterProgram("setzero", &setzero_program);
+```
+
+处理参数和输出时直接使用 `embedded_cli.h` 提供的 C API：
+
+- `embeddedCliGetTokenCount(args)`：获取参数个数（不含命令名）。
+- `embeddedCliGetToken(args, pos)`：获取第 `pos` 个参数（**从 `1` 开始计数**），超出范围返回 `nullptr`。
+- `embeddedCliPrint(cli, str)`：输出一行字符串并自动换行，同时保留当前正在输入的提示符行。
+
+### 直接使用原生 `EmbeddedCli` 指针
+
+如果已有现成的 C 风格绑定函数，或者工程里自己维护了 `EmbeddedCli` 实例、只想复用 librm 的命令对象，也有对应的底层入口：
+
+- `cli.cli()` 返回内部 `EmbeddedCli *`，可直接传给 `embeddedCliAddBinding()` 等原生 API。
+- `rm::modules::MakeCliBinding(name, program, help)` 把任意 `CliProgramInterface` 包装成 `CliCommandBinding` 结构体，可注册到外部自行创建的 `EmbeddedCli` 实例上。
+
+## 缓冲区与容量配置
+
+按规范，为保证内存确定性，librm的所有模块都不进行动态分配，而是在编译期就确定大小的缓冲区里进行各种操作，`Cli` 也不例外。
+
+`Cli` 有两个模板参数：
+
+```cpp
+template <usize CliBufferSize = 1024, usize TxBufferSize = 4096>
+class Cli;
+```
+
+| 模板参数        | 默认值 | 用途                                                                                                                         |
+| --------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `CliBufferSize` | `1024` | 供 `embedded_cli` 内部结构使用（接收缓冲、当前命令行缓冲、历史记录、命令绑定表），初始化空间不足时 `Init()` 会调用 `Throw()` |
+| `TxBufferSize`  | `4096` | 输出环形缓冲区与串口异步发送缓冲区的字节数（两者各占一份，因此总 RAM 约为 `2 * TxBufferSize`）                               |
+
+1. **若发现命令输出被截断了**：单条命令的输出一旦超过 `TxBufferSize`，最前面的内容会被覆盖掉。如果执行 `device list` 或 `cansniffer list` 时发现表头或前几行不见了，说明串口发送缓冲区不够大。把 `TxBufferSize` 调大即可（默认的 `4096` 约够打 50～60 行表格）。
+2. **最多注册 8 条命令**：默认配置下用户最多注册 8 条命令（内置的 `help` 不占名额），超出会触发异常。
+3. **STM32H7 的 DMA 限制**：STM32H7 的 DTCM 内存无法被 DMA 访问。如果串口发送开了 DMA，`Cli` 对象也要放到非 DTCM 区域（如 `RAM_D1`）；省事的做法是串口发送直接用中断模式（像开头示例那样把构造函数的第二个参数设为 `false`），这样 `Cli` 放哪都行。
+4. **不要在中断里调 `Process()`**：把它放在前台主循环里。

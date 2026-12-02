@@ -36,9 +36,9 @@ for (const rm::u16 id : sniffer.active_ids(std::chrono::milliseconds(500))) {
 
 `Update()` 只做搬运和累加，不涉及浮点运算；`stats()` 系列才计算频率，按需调用即可。
 
-## preview: CLI
+## 配合 CLI 在终端查看
 
-这部分功能仍在开发中，但作为后续的一个展望。`cansniffer` 命令可以在终端里输出各种统计信息：
+librm 内置了 `CanSnifferCliProgram`，可以把 `CanSniffer` 注册成串口终端命令，通过 `cansniffer list` 和 `cansniffer id <can_id>` 直接查看统计表格，具体用法见 [命令行交互终端 (CLI)](./cli.mdx)。
 
 ![](assets/cansniffer_cli.png)
 

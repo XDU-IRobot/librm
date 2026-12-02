@@ -70,7 +70,7 @@ struct CanIdStats {
  *        不是总线上的真实间隔，这会让窗口内的平均频率略微偏高、标准差偏大。
  * @note  CAN外设的硬件过滤器需要放行想观察的报文，否则统计不到。
  */
-template <usize MaxIds = 32, usize WindowSize = 16, usize MaxPendingFrames = 32>
+template <usize MaxIds = 12, usize WindowSize = 16, usize MaxPendingFrames = 32>
 class CanSniffer : public hal::CanFrameObserver {
   static_assert(MaxIds > 0, "MaxIds must be greater than 0");
   static_assert(WindowSize > 0, "WindowSize must be greater than 0");

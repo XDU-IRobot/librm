@@ -293,5 +293,10 @@ motors.OnDeviceStatusChange([](rm::device::Device *device) {
 - `bool Update()` - 更新所有设备状态，同时更新按状态分类的设备列表，返回是否所有设备都正常
 - `void OnDeviceStatusChange(CallbackType callback)` - 注册设备状态变化回调（当这个 `DeviceManager` 对象管理的任一设备的状态发生任何变化时触发）
 - `const etl::vector<Device *, kMaxDevices>& GetDeviceListByStatus(Device::Status status) const` - 根据状态获取设备列表（在每次调用 `Update()` 时更新）
+- `const etl::vector<DeviceEntry, kMaxDevices>& devices() const` - 获取已注册的全部设备条目引用
 - `etl::string<kMaxSummaryStringLength> GetSummaryString() const` - 获取设备状态摘要字符串，方便日志记录和调试。字符串超出长度限制时会自动截断并添加 "..." 标记
 - `bool all_device_ok() const` - 获取所有设备是否正常
+
+:::tip 在串口终端里查询
+配合 `DeviceCliProgram` 可以把 `DeviceManager` 注册到串口命令行中，用 `device summary` 和 `device list` 实时查看设备状态表，详见 [命令行交互终端 (CLI)](./cli.mdx)。
+:::
