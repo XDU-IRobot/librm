@@ -357,8 +357,8 @@ struct RefereeProtocol<RefereeRevision::kRm2027V100> {
   struct {
     u8 password[6];  // ASCII 字母或数字，不含字符串结束符
   } radar_password;
-  
-  u16 robot_interaction_payload_length{}; ///< 记录robot_interaction数据段长度，供应用层用来解读内容。
+
+  u16 robot_interaction_payload_length{};  ///< 记录robot_interaction数据段长度，供应用层用来解读内容。
 };
 
 #pragma pack(pop)
