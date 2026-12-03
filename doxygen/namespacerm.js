@@ -1,12 +1,12 @@
 var namespacerm =
 [
-    [ "detail", "namespacerm_1_1detail.html", "namespacerm_1_1detail" ],
     [ "device", "namespacerm_1_1device.html", "namespacerm_1_1device" ],
     [ "hal", "namespacerm_1_1hal.html", "namespacerm_1_1hal" ],
     [ "modules", "namespacerm_1_1modules.html", "namespacerm_1_1modules" ],
+    [ "detail", "namespacerm_1_1detail.html", "namespacerm_1_1detail" ],
     [ "basic_runtime_error", "classrm_1_1basic__runtime__error.html", "classrm_1_1basic__runtime__error" ],
-    [ "ThreadPool", "classrm_1_1ThreadPool.html", "classrm_1_1ThreadPool" ],
     [ "hal_error", "classrm_1_1hal__error.html", "classrm_1_1hal__error" ],
+    [ "ThreadPool", "classrm_1_1ThreadPool.html", "classrm_1_1ThreadPool" ],
     [ "f32", "namespacerm.html#abe438454936420638776f339c29718b1", null ],
     [ "f64", "namespacerm.html#a9fea0b33753053edbc024452364b2e92", null ],
     [ "i16", "namespacerm.html#ab0024293c4410554bd98c9bb792c8afb", null ],

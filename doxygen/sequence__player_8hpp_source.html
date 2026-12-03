@@ -124,7 +124,7 @@ $(function(){initNavTree('sequence__player_8hpp_source.html','',''); });
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &lt;etl/delegate.h&gt;</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1modules.html">rm::modules</a> {</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
@@ -150,8 +150,7 @@ $(function(){initNavTree('sequence__player_8hpp_source.html','',''); });
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>};</div>
 </div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
-<div class="foldopen" id="foldopen00080" data-start="{" data-end="}">
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="namespacerm_1_1modules_1_1detail.html">   80</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1modules_1_1detail.html">detail</a> {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1detail.html">detail</a> {</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> Tuple&gt;</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="structrm_1_1modules_1_1detail_1_1tuple__element__index.html">   82</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structrm_1_1modules_1_1detail_1_1tuple__element__index.html">tuple_element_index</a>;</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
@@ -169,7 +168,6 @@ $(function(){initNavTree('sequence__player_8hpp_source.html','',''); });
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>};</div>
 </div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>}  <span class="comment">// namespace detail</span></div>
-</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span></div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> OutputType, <span class="keyword">typename</span>... SequenceTypes&gt;</div>
 <div class="foldopen" id="foldopen00131" data-start="{" data-end="};">
@@ -266,8 +264,8 @@ $(function(){initNavTree('sequence__player_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1modules_1_1SequencePlayer_html_a6e315a55b50db842a53a619b6d8ed1ba"><div class="ttname"><a href="classrm_1_1modules_1_1SequencePlayer.html#a6e315a55b50db842a53a619b6d8ed1ba">rm::modules::SequencePlayer::Update</a></div><div class="ttdeci">Output Update()</div><div class="ttdoc">更新当前序列并获取输出</div><div class="ttdef"><b>定义</b> sequence_player.hpp:158</div></div>
 <div class="ttc" id="aclassrm_1_1modules_1_1SequencePlayer_html_acb59128f30e689c3cf02545697c10816"><div class="ttname"><a href="classrm_1_1modules_1_1SequencePlayer.html#acb59128f30e689c3cf02545697c10816">rm::modules::SequencePlayer::SetSequence</a></div><div class="ttdeci">void SetSequence()</div><div class="ttdoc">切换当前的序列生成器</div><div class="ttdef"><b>定义</b> sequence_player.hpp:149</div></div>
 <div class="ttc" id="aclassrm_1_1modules_1_1SequencePlayer_html_adac85e8b5afca2442219b3252b3a7f35"><div class="ttname"><a href="classrm_1_1modules_1_1SequencePlayer.html#adac85e8b5afca2442219b3252b3a7f35">rm::modules::SequencePlayer&lt; BuzzerNote, MelodyTypes... &gt;::Output</a></div><div class="ttdeci">BuzzerNote Output</div><div class="ttdef"><b>定义</b> sequence_player.hpp:137</div></div>
-<div class="ttc" id="anamespacerm_1_1modules_1_1detail_html"><div class="ttname"><a href="namespacerm_1_1modules_1_1detail.html">rm::modules::detail</a></div><div class="ttdef"><b>定义</b> sequence_player.hpp:80</div></div>
-<div class="ttc" id="anamespacerm_1_1modules_html"><div class="ttname"><a href="namespacerm_1_1modules.html">rm::modules</a></div><div class="ttdef"><b>定义</b> ahrs_interface.hpp:33</div></div>
+<div class="ttc" id="anamespacerm_1_1detail_html"><div class="ttname"><a href="namespacerm_1_1detail.html">rm::detail</a></div><div class="ttdef"><b>定义</b> traits.hpp:32</div></div>
+<div class="ttc" id="anamespacerm_1_1modules_html"><div class="ttname"><a href="namespacerm_1_1modules.html">rm::modules</a></div><div class="ttdef"><b>定义</b> ahrs_interface.hpp:36</div></div>
 <div class="ttc" id="anamespacerm_html_a1df35482f4a88e1fe1450c7eb4cf4630"><div class="ttname"><a href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">rm::usize</a></div><div class="ttdeci">size_t usize</div><div class="ttdef"><b>定义</b> typedefs.hpp:51</div></div>
 <div class="ttc" id="anamespacerm_html_aae5bb39b0da6b1cf1b7ed1c03342ec66"><div class="ttname"><a href="namespacerm.html#aae5bb39b0da6b1cf1b7ed1c03342ec66">rm::u32</a></div><div class="ttdeci">uint32_t u32</div><div class="ttdef"><b>定义</b> typedefs.hpp:45</div></div>
 <div class="ttc" id="astructrm_1_1modules_1_1detail_1_1tuple__element__index_3_01T_00_01std_1_1tuple_3_01T_00_01Ts_8_8_8_01_4_01_4_html_affe35b5b53250c9859db95c616903d62"><div class="ttname"><a href="structrm_1_1modules_1_1detail_1_1tuple__element__index_3_01T_00_01std_1_1tuple_3_01T_00_01Ts_8_8_8_01_4_01_4.html#affe35b5b53250c9859db95c616903d62">rm::modules::detail::tuple_element_index&lt; T, std::tuple&lt; T, Ts... &gt; &gt;::value</a></div><div class="ttdeci">static constexpr usize value</div><div class="ttdef"><b>定义</b> sequence_player.hpp:86</div></div>

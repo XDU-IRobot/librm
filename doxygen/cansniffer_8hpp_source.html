@@ -127,7 +127,7 @@ $(function(){initNavTree('cansniffer_8hpp_source.html','',''); });
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &lt;etl/vector.h&gt;</span></div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="can__interface_8hpp.html">librm/hal/can_interface.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1modules.html">rm::modules</a> {</div>
@@ -143,7 +143,7 @@ $(function(){initNavTree('cansniffer_8hpp_source.html','',''); });
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
 </div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keyword">template</span> &lt;usize MaxIds = 32, usize WindowSize = 16, usize MaxPendingFrames = 32&gt;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keyword">template</span> &lt;usize MaxIds = 12, usize WindowSize = 16, usize MaxPendingFrames = 32&gt;</div>
 <div class="foldopen" id="foldopen00074" data-start="{" data-end="};">
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classrm_1_1modules_1_1CanSniffer.html">   74</a></span><span class="keyword">class </span><a class="code hl_function" href="classrm_1_1modules_1_1CanSniffer.html#a44a7941761a5b898af0db1e0d9758dac">CanSniffer</a> : <span class="keyword">public</span> <a class="code hl_typedef" href="namespacerm_1_1hal.html#a1e8b6d153695e59a727ec0961748d6a6">hal::CanFrameObserver</a> {</div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keyword">static_assert</span>(MaxIds &gt; 0, <span class="stringliteral">&quot;MaxIds must be greater than 0&quot;</span>);</div>
@@ -380,7 +380,7 @@ $(function(){initNavTree('cansniffer_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1modules_1_1CanSniffer_html_ae87ba28f5d6b08daaea7c6d6597c5b49"><div class="ttname"><a href="classrm_1_1modules_1_1CanSniffer.html#ae87ba28f5d6b08daaea7c6d6597c5b49">rm::modules::CanSniffer::StatsList</a></div><div class="ttdeci">etl::vector&lt; CanIdStats, MaxIds &gt; StatsList</div><div class="ttdef"><b>定义</b> cansniffer.hpp:82</div></div>
 <div class="ttc" id="aclassrm_1_1modules_1_1CanSniffer_html_aeccdea51aff3be7249f9e62d5f55fcbf"><div class="ttname"><a href="classrm_1_1modules_1_1CanSniffer.html#aeccdea51aff3be7249f9e62d5f55fcbf">rm::modules::CanSniffer::notification</a></div><div class="ttdeci">void notification(const hal::CanFrame &amp;msg) override</div><div class="ttdoc">总线观察者入口，由CAN总线在接收上下文调用，不要手动调用</div><div class="ttdef"><b>定义</b> cansniffer.hpp:164</div></div>
 <div class="ttc" id="anamespacerm_1_1hal_html_a1e8b6d153695e59a727ec0961748d6a6"><div class="ttname"><a href="namespacerm_1_1hal.html#a1e8b6d153695e59a727ec0961748d6a6">rm::hal::CanFrameObserver</a></div><div class="ttdeci">etl::observer&lt; const CanFrame &amp; &gt; CanFrameObserver</div><div class="ttdoc">CAN帧观察者接口</div><div class="ttdef"><b>定义</b> can_interface.hpp:85</div></div>
-<div class="ttc" id="anamespacerm_1_1modules_html"><div class="ttname"><a href="namespacerm_1_1modules.html">rm::modules</a></div><div class="ttdef"><b>定义</b> ahrs_interface.hpp:33</div></div>
+<div class="ttc" id="anamespacerm_1_1modules_html"><div class="ttname"><a href="namespacerm_1_1modules.html">rm::modules</a></div><div class="ttdef"><b>定义</b> ahrs_interface.hpp:36</div></div>
 <div class="ttc" id="anamespacerm_html_a1df35482f4a88e1fe1450c7eb4cf4630"><div class="ttname"><a href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">rm::usize</a></div><div class="ttdeci">size_t usize</div><div class="ttdef"><b>定义</b> typedefs.hpp:51</div></div>
 <div class="ttc" id="anamespacerm_html_a287a55f70760f2a0c8cfdacddd9b2d34"><div class="ttname"><a href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">rm::u8</a></div><div class="ttdeci">uint8_t u8</div><div class="ttdef"><b>定义</b> typedefs.hpp:43</div></div>
 <div class="ttc" id="anamespacerm_html_a8f3662a01c5fa99494989944ee6c6157"><div class="ttname"><a href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">rm::u16</a></div><div class="ttdeci">uint16_t u16</div><div class="ttdef"><b>定义</b> typedefs.hpp:44</div></div>

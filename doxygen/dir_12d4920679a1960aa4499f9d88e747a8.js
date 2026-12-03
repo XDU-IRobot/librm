@@ -8,8 +8,6 @@ var dir_12d4920679a1960aa4499f9d88e747a8 =
     [ "gpio_interface.hpp", "gpio__interface_8hpp.html", "gpio__interface_8hpp" ],
     [ "serial.hpp", "serial_8hpp.html", null ],
     [ "serial_interface.hpp", "serial__interface_8hpp.html", "serial__interface_8hpp" ],
-    [ "spi.hpp", "spi_8hpp.html", null ],
-    [ "spi_interface.hpp", "spi__interface_8hpp.html", "spi__interface_8hpp" ],
     [ "throttled_can.hpp", "throttled__can_8hpp.html", "throttled__can_8hpp" ],
     [ "timer.hpp", "timer_8hpp.html", "timer_8hpp" ],
     [ "timer_interface.hpp", "timer__interface_8hpp.html", "timer__interface_8hpp" ]

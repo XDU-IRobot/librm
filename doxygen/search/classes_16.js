@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['you_0',['You',['../classrm_1_1modules_1_1buzzer__melody_1_1You.html',1,'rm::modules::buzzer_melody']]]
+  ['ws2812led_0',['WS2812Led',['../classrm_1_1device_1_1WS2812Led.html',1,'rm::device']]]
 ];

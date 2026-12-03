@@ -113,8 +113,8 @@ Public 成员函数</h2></td></tr>
 <tr class="memdesc:ac16ef9434dc6337a16031fa5d429cdc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新数据（有磁力计）  <br /></td></tr>
 <tr class="memitem:a8f5a274077f45f0a31df7a098f800c8e" id="r_a8f5a274077f45f0a31df7a098f800c8e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f5a274077f45f0a31df7a098f800c8e">Update</a> (const <a class="el" href="structrm_1_1modules_1_1ImuData6Dof.html">ImuData6Dof</a> &amp;data) override</td></tr>
 <tr class="memdesc:a8f5a274077f45f0a31df7a098f800c8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新数据（无磁力计）  <br /></td></tr>
-<tr class="memitem:a5469c7842b6f9bcf786a4ec24c1f24ff" id="r_a5469c7842b6f9bcf786a4ec24c1f24ff"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structrm_1_1modules_1_1EulerAngle.html">EulerAngle</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5469c7842b6f9bcf786a4ec24c1f24ff">euler_angle</a> () const override</td></tr>
-<tr class="memitem:a50ae6252fe2c32bbeba6145a7842d642" id="r_a50ae6252fe2c32bbeba6145a7842d642"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structrm_1_1modules_1_1Quaternion.html">Quaternion</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50ae6252fe2c32bbeba6145a7842d642">quaternion</a> () const override</td></tr>
+<tr class="memitem:ad14e307d7089cadfb761b6189fdbabcb" id="r_ad14e307d7089cadfb761b6189fdbabcb"><td class="memItemLeft" align="right" valign="top">const Eigen::Vector3f &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad14e307d7089cadfb761b6189fdbabcb">euler_angle</a> () const override</td></tr>
+<tr class="memitem:af74d3e715657c38c60cf094fe6550aec" id="r_af74d3e715657c38c60cf094fe6550aec"><td class="memItemLeft" align="right" valign="top">const Eigen::Quaternionf &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af74d3e715657c38c60cf094fe6550aec">quaternion</a> () const override</td></tr>
 <tr class="inherit_header pub_methods_classrm_1_1modules_1_1AhrsInterface"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classrm_1_1modules_1_1AhrsInterface')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public 成员函数 继承自 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html">rm::modules::AhrsInterface</a></td></tr>
 <tr class="memitem:ac8055dff10297d17efb8518162290bfa inherit pub_methods_classrm_1_1modules_1_1AhrsInterface" id="r_ac8055dff10297d17efb8518162290bfa"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#ac8055dff10297d17efb8518162290bfa">~AhrsInterface</a> ()=default</td></tr>
 </table>
@@ -187,8 +187,8 @@ Public 成员函数</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
-<a id="a5469c7842b6f9bcf786a4ec24c1f24ff" name="a5469c7842b6f9bcf786a4ec24c1f24ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5469c7842b6f9bcf786a4ec24c1f24ff">&#9670;&#160;</a></span>euler_angle()</h2>
+<a id="ad14e307d7089cadfb761b6189fdbabcb" name="ad14e307d7089cadfb761b6189fdbabcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad14e307d7089cadfb761b6189fdbabcb">&#9670;&#160;</a></span>euler_angle()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -197,7 +197,7 @@ Public 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structrm_1_1modules_1_1EulerAngle.html">EulerAngle</a> &amp; rm::modules::MahonyAhrs::euler_angle </td>
+          <td class="memname">const Eigen::Vector3f &amp; rm::modules::MahonyAhrs::euler_angle </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -211,12 +211,12 @@ Public 成员函数</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>返回</dt><dd>姿态欧拉角 </dd></dl>
 
-<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#a3a508dfc05657c271a113ae63d3d76e2">rm::modules::AhrsInterface</a>.</p>
+<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#a52ac1b1c3e7e79f9eb91683048bef501">rm::modules::AhrsInterface</a>.</p>
 
 </div>
 </div>
-<a id="a50ae6252fe2c32bbeba6145a7842d642" name="a50ae6252fe2c32bbeba6145a7842d642"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50ae6252fe2c32bbeba6145a7842d642">&#9670;&#160;</a></span>quaternion()</h2>
+<a id="af74d3e715657c38c60cf094fe6550aec" name="af74d3e715657c38c60cf094fe6550aec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af74d3e715657c38c60cf094fe6550aec">&#9670;&#160;</a></span>quaternion()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225,7 +225,7 @@ Public 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structrm_1_1modules_1_1Quaternion.html">Quaternion</a> &amp; rm::modules::MahonyAhrs::quaternion </td>
+          <td class="memname">const Eigen::Quaternionf &amp; rm::modules::MahonyAhrs::quaternion </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -239,7 +239,7 @@ Public 成员函数</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>返回</dt><dd>姿态四元数 </dd></dl>
 
-<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#aab7f1c60cd1e465e47f8b945275549c7">rm::modules::AhrsInterface</a>.</p>
+<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#a2d5a9c7e47719de5bd70a7dde61fbf22">rm::modules::AhrsInterface</a>.</p>
 
 </div>
 </div>

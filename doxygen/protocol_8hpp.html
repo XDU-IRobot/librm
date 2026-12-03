@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/referee/protocol.hpp 文件参考</title>
+<title>librm: src/librm/device/portable/referee/protocol.hpp 文件参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -96,12 +96,14 @@ $(function(){initNavTree('protocol_8hpp.html','',''); });
 
 <p>裁判系统串口协议  
 <a href="#details">更多...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="typedefs_8hpp_source.html">librm/core/typedefs.hpp</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="typedefs_8hpp_source.html">librm/typedefs.hpp</a>&quot;</code><br />
 </div>
 <p><a href="protocol_8hpp_source.html">浏览该文件的源代码.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 类</h2></td></tr>
+<tr class="memitem:rm_3A_3Adevice_3A_3ARefereeFrameMaxLen_3C_20revision_20_3E" id="r_rm_3A_3Adevice_3A_3ARefereeFrameMaxLen_3C_20revision_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structrm_1_1device_1_1RefereeFrameMaxLen.html">rm::device::RefereeFrameMaxLen&lt; revision &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">接收帧长上限（含帧头和校验位），各协议版本必须为自身显式特化  <a href="structrm_1_1device_1_1RefereeFrameMaxLen.html#details">更多...</a><br /></td></tr>
 <tr class="memitem:rm_3A_3Adevice_3A_3ARefereeCmdId_3C_20revision_20_3E" id="r_rm_3A_3Adevice_3A_3ARefereeCmdId_3C_20revision_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structrm_1_1device_1_1RefereeCmdId.html">rm::device::RefereeCmdId&lt; revision &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">裁判系统协议命令码  <a href="structrm_1_1device_1_1RefereeCmdId.html#details">更多...</a><br /></td></tr>
 <tr class="memitem:rm_3A_3Adevice_3A_3ARefereeProtocol_3C_20revision_20_3E" id="r_rm_3A_3Adevice_3A_3ARefereeProtocol_3C_20revision_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structrm_1_1device_1_1RefereeProtocol.html">rm::device::RefereeProtocol&lt; revision &gt;</a></td></tr>
@@ -116,17 +118,20 @@ $(function(){initNavTree('protocol_8hpp.html','',''); });
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 枚举</h2></td></tr>
-<tr class="memitem:a097a9fa7f69d2f1da75170c9c3bc2137" id="r_a097a9fa7f69d2f1da75170c9c3bc2137"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137">rm::device::RefereeRevision</a> { <a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137a7cd06295085975805e35f1d05cfbe21c">rm::device::kV164</a>
+<tr class="memitem:a097a9fa7f69d2f1da75170c9c3bc2137" id="r_a097a9fa7f69d2f1da75170c9c3bc2137"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137">rm::device::RefereeRevision</a> { <br />
+&#160;&#160;<a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137a7cd06295085975805e35f1d05cfbe21c">rm::device::kV164</a>
 , <a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137a73c38af9bce570ddd6d0f4a4322d66db">rm::device::kV170</a>
 , <a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137aadb7cc154ab0306517d098bb5c5698db">rm::device::kNewV110</a>
 , <a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137a417331857fc4c86abd6d12fd09af414d">rm::device::kNewV120</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137adb44d9fbdeb0a2662ae8a97d567511cd">rm::device::kRm2027V100</a>
+<br />
  }</td></tr>
 <tr class="memdesc:a097a9fa7f69d2f1da75170c9c3bc2137"><td class="mdescLeft">&#160;</td><td class="mdescRight">裁判系统协议版本  <a href="namespacerm_1_1device.html#a097a9fa7f69d2f1da75170c9c3bc2137">更多...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 变量</h2></td></tr>
 <tr class="memitem:ab0c6e6d96348cc9c975ca338a3d74bc2" id="r_ab0c6e6d96348cc9c975ca338a3d74bc2"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">u8</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#ab0c6e6d96348cc9c975ca338a3d74bc2">rm::device::kRefProtocolHeaderSof</a> = 0xa5</td></tr>
-<tr class="memitem:adbe7387e1790e7f6abe48808605e870b" id="r_adbe7387e1790e7f6abe48808605e870b"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#adbe7387e1790e7f6abe48808605e870b">rm::device::kRefProtocolFrameMaxLen</a> = 128</td></tr>
 <tr class="memitem:ae901b119dde1ffa28221788d22ff284c" id="r_ae901b119dde1ffa28221788d22ff284c"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#ae901b119dde1ffa28221788d22ff284c">rm::device::kRefProtocolHeaderLen</a> = 5</td></tr>
 <tr class="memitem:a9704eea8e450ed43991826961aa5c67a" id="r_a9704eea8e450ed43991826961aa5c67a"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#a9704eea8e450ed43991826961aa5c67a">rm::device::kRefProtocolCmdIdLen</a> = 2</td></tr>
 <tr class="memitem:a52dab83612f7dbac26a53b3e9a5f85d1" id="r_a52dab83612f7dbac26a53b3e9a5f85d1"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerm_1_1device.html#a52dab83612f7dbac26a53b3e9a5f85d1">rm::device::kRefProtocolCrc16Len</a> = 2</td></tr>
@@ -147,7 +152,7 @@ $(function(){initNavTree('protocol_8hpp.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_157d4c9b9c9ce25c0e375238efe6b886.html">referee</a></li><li class="navelem"><a href="protocol_8hpp.html">protocol.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="dir_3a7820c9d414a65cd82716f26e1d0e84.html">referee</a></li><li class="navelem"><a href="protocol_8hpp.html">protocol.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/supercap/supercap.hpp 源文件</title>
+<title>librm: src/librm/device/portable/supercap.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,11 +116,11 @@ $(function(){initNavTree('supercap_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_SUPERCAP_SUPERCAP_HPP</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_SUPERCAP_SUPERCAP_HPP</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_SUPERCAP_HPP</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_SUPERCAP_HPP</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &quot;<a class="code" href="can__device_8hpp.html">librm/device/can_device.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &quot;<a class="code" href="can__device_8hpp.html">librm/device/portable/can_device.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1device.html">rm::device</a> {</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
@@ -163,7 +163,7 @@ $(function(){initNavTree('supercap_8hpp_source.html','',''); });
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}  <span class="comment">// namespace rm::device</span></div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_SUPERCAP_SUPERCAP_HPP</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_PORTABLE_SUPERCAP_HPP</span></div>
 <div class="ttc" id="acan__device_8hpp_html"><div class="ttname"><a href="can__device_8hpp.html">can_device.hpp</a></div><div class="ttdoc">CAN设备抽象类</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1CanDevice_html_ad856d512f7463057200fc9dd09d0e59e"><div class="ttname"><a href="classrm_1_1device_1_1CanDevice.html#ad856d512f7463057200fc9dd09d0e59e">rm::device::CanDevice::CanDevice</a></div><div class="ttdeci">CanDevice(hal::CanInterface &amp;can)</div><div class="ttdef"><b>定义</b> can_device.hpp:53</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1SuperCap_html_a38b231ca8b0fcce32d0070b56898bf27"><div class="ttname"><a href="classrm_1_1device_1_1SuperCap.html#a38b231ca8b0fcce32d0070b56898bf27">rm::device::SuperCap::SuperCap</a></div><div class="ttdeci">SuperCap(hal::CanInterface &amp;can)</div><div class="ttdef"><b>定义</b> supercap.cc:36</div></div>
@@ -177,7 +177,7 @@ $(function(){initNavTree('supercap_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1SuperCap_html_ace9b8994463b2d273c0e7e34bf9c4d75"><div class="ttname"><a href="classrm_1_1device_1_1SuperCap.html#ace9b8994463b2d273c0e7e34bf9c4d75">rm::device::SuperCap::SuperCap</a></div><div class="ttdeci">SuperCap(SuperCap &amp;&amp;other) noexcept=default</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1SuperCap_html_ad1045518c98cd732608c18df9902922c"><div class="ttname"><a href="classrm_1_1device_1_1SuperCap.html#ad1045518c98cd732608c18df9902922c">rm::device::SuperCap::error</a></div><div class="ttdeci">bool error(SuperCapError error) const</div><div class="ttdef"><b>定义</b> supercap.cc:52</div></div>
 <div class="ttc" id="aclassrm_1_1hal_1_1CanInterface_html"><div class="ttname"><a href="classrm_1_1hal_1_1CanInterface.html">rm::hal::CanInterface</a></div><div class="ttdoc">CAN接口类</div><div class="ttdef"><b>定义</b> can_interface.hpp:91</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_1_1device_html_a520cae32c0d3c11485bf66d736ae2b23"><div class="ttname"><a href="namespacerm_1_1device.html#a520cae32c0d3c11485bf66d736ae2b23">rm::device::SuperCapError</a></div><div class="ttdeci">SuperCapError</div><div class="ttdoc">超级电容的错误flags各位的定义</div><div class="ttdef"><b>定义</b> supercap.hpp:39</div></div>
 <div class="ttc" id="anamespacerm_1_1device_html_a520cae32c0d3c11485bf66d736ae2b23a50ec98d6918446dccb689557dd045b51"><div class="ttname"><a href="namespacerm_1_1device.html#a520cae32c0d3c11485bf66d736ae2b23a50ec98d6918446dccb689557dd045b51">rm::device::SuperCapError::kNoData</a></div><div class="ttdeci">@ kNoData</div><div class="ttdef"><b>定义</b> supercap.hpp:44</div></div>
 <div class="ttc" id="anamespacerm_1_1device_html_a520cae32c0d3c11485bf66d736ae2b23a943a6e7d0cf0f3d16469604e31da61a7"><div class="ttname"><a href="namespacerm_1_1device.html#a520cae32c0d3c11485bf66d736ae2b23a943a6e7d0cf0f3d16469604e31da61a7">rm::device::SuperCapError::kInputUnderVoltage</a></div><div class="ttdeci">@ kInputUnderVoltage</div><div class="ttdef"><b>定义</b> supercap.hpp:43</div></div>
@@ -196,7 +196,7 @@ $(function(){initNavTree('supercap_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_39ff50bc82bc692fce8e78ca26e2d6a0.html">supercap</a></li><li class="navelem"><a href="supercap_8hpp.html">supercap.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="supercap_8hpp.html">supercap.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

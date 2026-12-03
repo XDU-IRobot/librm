@@ -132,7 +132,7 @@ Public 成员函数</h2></td></tr>
 <tr class="memdesc:aeccdea51aff3be7249f9e62d5f55fcbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">总线观察者入口，由CAN总线在接收上下文调用，不要手动调用  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt;<br />
+<div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt;<br />
 class rm::modules::CanSniffer&lt; MaxIds, WindowSize, MaxPendingFrames &gt;</div><p>CAN总线报文嗅探器 </p>
 <p>挂在CAN总线上统计各ID的活跃情况和出现频率，功能类似can-utils的cansniffer， 但不打印终端表格，而是提供查询接口供应用读取。 </p><dl class="tparams"><dt>模板参数</dt><dd>
   <table class="tparams">
@@ -162,7 +162,7 @@ CAN外设的硬件过滤器需要放行想观察的报文，否则统计不到�
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="classrm_1_1modules_1_1CanSniffer.html">rm::modules::CanSniffer</a>&lt; MaxIds, WindowSize, MaxPendingFrames &gt;::clock = std::chrono::steady_clock</td>
@@ -178,7 +178,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="classrm_1_1modules_1_1CanSniffer.html">rm::modules::CanSniffer</a>&lt; MaxIds, WindowSize, MaxPendingFrames &gt;::duration = clock::duration</td>
@@ -194,7 +194,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="classrm_1_1modules_1_1CanSniffer.html">rm::modules::CanSniffer</a>&lt; MaxIds, WindowSize, MaxPendingFrames &gt;::IdList = etl::vector&lt;<a class="el" href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">u16</a>, MaxIds&gt;</td>
@@ -210,7 +210,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="classrm_1_1modules_1_1CanSniffer.html">rm::modules::CanSniffer</a>&lt; MaxIds, WindowSize, MaxPendingFrames &gt;::StatsList = etl::vector&lt;<a class="el" href="structrm_1_1modules_1_1CanIdStats.html">CanIdStats</a>, MaxIds&gt;</td>
@@ -227,7 +227,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -260,7 +260,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -287,7 +287,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -315,7 +315,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -351,7 +351,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -381,7 +381,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -416,7 +416,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -443,7 +443,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -473,7 +473,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -509,7 +509,7 @@ template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf46
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 32, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
+template&lt;<a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxIds = 12, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> WindowSize = 16, <a class="el" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> MaxPendingFrames = 32&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">

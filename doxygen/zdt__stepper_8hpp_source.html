@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/actuator/zdt_stepper.hpp 源文件</title>
+<title>librm: src/librm/device/portable/zdt_stepper.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,12 +116,12 @@ $(function(){initNavTree('zdt__stepper_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_ACTUATOR_ZDT_STEPPER_HPP</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_ACTUATOR_ZDT_STEPPER_HPP</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_ZDT_STEPPER_HPP</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_ZDT_STEPPER_HPP</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;etl/span.h&gt;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="time_8hpp.html">librm/core/time.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="time_8hpp.html">librm/time.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="serial__interface_8hpp.html">librm/hal/serial_interface.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;<a class="code" href="device_8hpp.html">librm/device/device.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
@@ -163,7 +163,7 @@ $(function(){initNavTree('zdt__stepper_8hpp_source.html','',''); });
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>}  <span class="comment">// namespace rm::device</span></div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_ACTUATOR_ZDT_STEPPER_HPP</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_PORTABLE_ZDT_STEPPER_HPP</span></div>
 <div class="ttc" id="aclassrm_1_1device_1_1Device_html_a769d2371dac57ae08f5a17948bbdefd6"><div class="ttname"><a href="classrm_1_1device_1_1Device.html#a769d2371dac57ae08f5a17948bbdefd6">rm::device::Device::Device</a></div><div class="ttdeci">Device()</div><div class="ttdef"><b>定义</b> device.cc:42</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1ZdtStepper_html_a116d0ed8b48f5f586098cab7962c93f9"><div class="ttname"><a href="classrm_1_1device_1_1ZdtStepper.html#a116d0ed8b48f5f586098cab7962c93f9">rm::device::ZdtStepper::MotorSyncCtrl</a></div><div class="ttdeci">void MotorSyncCtrl()</div><div class="ttdoc">触发和这个电机在同一条串口总线上的所有电机执行同步命令</div><div class="ttdef"><b>定义</b> zdt_stepper.cc:88</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1ZdtStepper_html_a156271cf6f9937e411ee38e5b1e7f654"><div class="ttname"><a href="classrm_1_1device_1_1ZdtStepper.html#a156271cf6f9937e411ee38e5b1e7f654">rm::device::ZdtStepper::MotorVelCtrl</a></div><div class="ttdeci">void MotorVelCtrl(u16 vel, u8 acc, bool sync)</div><div class="ttdoc">速度模式</div><div class="ttdef"><b>定义</b> zdt_stepper.cc:41</div></div>
@@ -177,7 +177,7 @@ $(function(){initNavTree('zdt__stepper_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1ZdtStepper_html_afda941f79b5e972550fe55217ed24e87"><div class="ttname"><a href="classrm_1_1device_1_1ZdtStepper.html#afda941f79b5e972550fe55217ed24e87">rm::device::ZdtStepper::pos</a></div><div class="ttdeci">f32 pos</div><div class="ttdef"><b>定义</b> zdt_stepper.hpp:94</div></div>
 <div class="ttc" id="aclassrm_1_1hal_1_1SerialInterface_html"><div class="ttname"><a href="classrm_1_1hal_1_1SerialInterface.html">rm::hal::SerialInterface</a></div><div class="ttdoc">同步写 + 异步读（最常用的嵌入式串口组合）</div><div class="ttdef"><b>定义</b> serial_interface.hpp:145</div></div>
 <div class="ttc" id="adevice_8hpp_html"><div class="ttname"><a href="device_8hpp.html">device.hpp</a></div><div class="ttdoc">驱动框架的设备基类，主要功能为监视设备在线状态</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_html_a287a55f70760f2a0c8cfdacddd9b2d34"><div class="ttname"><a href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">rm::u8</a></div><div class="ttdeci">uint8_t u8</div><div class="ttdef"><b>定义</b> typedefs.hpp:43</div></div>
 <div class="ttc" id="anamespacerm_html_a8f3662a01c5fa99494989944ee6c6157"><div class="ttname"><a href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">rm::u16</a></div><div class="ttdeci">uint16_t u16</div><div class="ttdef"><b>定义</b> typedefs.hpp:44</div></div>
 <div class="ttc" id="anamespacerm_html_aae5bb39b0da6b1cf1b7ed1c03342ec66"><div class="ttname"><a href="namespacerm.html#aae5bb39b0da6b1cf1b7ed1c03342ec66">rm::u32</a></div><div class="ttdeci">uint32_t u32</div><div class="ttdef"><b>定义</b> typedefs.hpp:45</div></div>
@@ -190,7 +190,7 @@ $(function(){initNavTree('zdt__stepper_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_a5828826e2414dc98d48f4718a622200.html">actuator</a></li><li class="navelem"><a href="zdt__stepper_8hpp.html">zdt_stepper.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="zdt__stepper_8hpp.html">zdt_stepper.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

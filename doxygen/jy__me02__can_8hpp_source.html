@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/sensor/jy_me02_can.hpp 源文件</title>
+<title>librm: src/librm/device/portable/jy_me02_can.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,8 +116,8 @@ $(function(){initNavTree('jy__me02__can_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_SENSOR_JY_ME02_CAN_HPP</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_SENSOR_JY_ME02_CAN_HPP</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_JY_ME02_CAN_HPP</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_JY_ME02_CAN_HPP</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1device.html">rm::device</a> {</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
@@ -179,7 +179,7 @@ $(function(){initNavTree('jy__me02__can_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1JyMe02Can_html_abf5dca8959321cd191ce47499fb16072"><div class="ttname"><a href="classrm_1_1device_1_1JyMe02Can.html#abf5dca8959321cd191ce47499fb16072">rm::device::JyMe02Can::rotations</a></div><div class="ttdeci">u16 rotations() const</div><div class="ttdef"><b>定义</b> jy_me02_can.hpp:80</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1JyMe02Can_html_ac6f537f9174d0847d4da0eee2a82f363"><div class="ttname"><a href="classrm_1_1device_1_1JyMe02Can.html#ac6f537f9174d0847d4da0eee2a82f363">rm::device::JyMe02Can::RxCallback</a></div><div class="ttdeci">void RxCallback(const hal::CanFrame *msg) override</div><div class="ttdoc">收到CAN报文的处理入口</div><div class="ttdef"><b>定义</b> jy_me02_can.hpp:49</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1JyMe02Can_html_acca51052cb46b2cf4571995b591c3a61"><div class="ttname"><a href="classrm_1_1device_1_1JyMe02Can.html#acca51052cb46b2cf4571995b591c3a61">rm::device::JyMe02Can::angle_deg</a></div><div class="ttdeci">f32 angle_deg() const</div><div class="ttdef"><b>定义</b> jy_me02_can.hpp:77</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_1_1hal_html"><div class="ttname"><a href="namespacerm_1_1hal.html">rm::hal</a></div><div class="ttdef"><b>定义</b> can.hpp:42</div></div>
 <div class="ttc" id="anamespacerm_html_a8f3662a01c5fa99494989944ee6c6157"><div class="ttname"><a href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">rm::u16</a></div><div class="ttdeci">uint16_t u16</div><div class="ttdef"><b>定义</b> typedefs.hpp:44</div></div>
 <div class="ttc" id="anamespacerm_html_abe438454936420638776f339c29718b1"><div class="ttname"><a href="namespacerm.html#abe438454936420638776f339c29718b1">rm::f32</a></div><div class="ttdeci">float f32</div><div class="ttdef"><b>定义</b> typedefs.hpp:52</div></div>
@@ -192,7 +192,7 @@ $(function(){initNavTree('jy__me02__can_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_9fcfdcb111b6ce4c5fa85a7697dddfab.html">sensor</a></li><li class="navelem"><a href="jy__me02__can_8hpp.html">jy_me02_can.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="jy__me02__can_8hpp.html">jy_me02_can.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

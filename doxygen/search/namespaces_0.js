@@ -3,7 +3,7 @@ var searchData=
   ['rm_0',['rm',['../namespacerm.html',1,'']]],
   ['rm_3a_3adetail_1',['detail',['../namespacerm_1_1detail.html',1,'rm']]],
   ['rm_3a_3adevice_2',['device',['../namespacerm_1_1device.html',1,'rm']]],
-  ['rm_3a_3adevice_3a_3arm_3',['rm',['../namespacerm_1_1device_1_1rm.html',1,'rm::device']]],
+  ['rm_3a_3adevice_3a_3adetail_3',['detail',['../namespacerm_1_1device_1_1detail.html',1,'rm::device']]],
   ['rm_3a_3ahal_4',['hal',['../namespacerm_1_1hal.html',1,'rm']]],
   ['rm_3a_3ahal_3a_3adetail_5',['detail',['../namespacerm_1_1hal_1_1detail.html',1,'rm::hal']]],
   ['rm_3a_3ahal_3a_3alinux_5f_6',['linux_',['../namespacerm_1_1hal_1_1linux__.html',1,'rm::hal']]],

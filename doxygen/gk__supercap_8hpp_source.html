@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/supercap/gk_supercap.hpp 源文件</title>
+<title>librm: src/librm/device/portable/gk_supercap.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,10 +116,10 @@ $(function(){initNavTree('gk__supercap_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_SUPERCAP_GK_SUPERCAP_HPP</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_SUPERCAP_GK_SUPERCAP_HPP</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_GK_SUPERCAP_HPP</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_GK_SUPERCAP_HPP</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="can__device_8hpp.html">librm/device/can_device.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="can__device_8hpp.html">librm/device/portable/can_device.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1device.html">rm::device</a> {</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
@@ -174,7 +174,7 @@ $(function(){initNavTree('gk__supercap_8hpp_source.html','',''); });
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>}  <span class="comment">// namespace rm::device</span></div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_SUPERCAP_GK_SUPERCAP_HPP</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_PORTABLE_GK_SUPERCAP_HPP</span></div>
 <div class="ttc" id="acan__device_8hpp_html"><div class="ttname"><a href="can__device_8hpp.html">can_device.hpp</a></div><div class="ttdoc">CAN设备抽象类</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1CanDevice_html_ad856d512f7463057200fc9dd09d0e59e"><div class="ttname"><a href="classrm_1_1device_1_1CanDevice.html#ad856d512f7463057200fc9dd09d0e59e">rm::device::CanDevice::CanDevice</a></div><div class="ttdeci">CanDevice(hal::CanInterface &amp;can)</div><div class="ttdef"><b>定义</b> can_device.hpp:53</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1GkSupercap_html_a0d8d73066c31cef97946103f5101c3c7"><div class="ttname"><a href="classrm_1_1device_1_1GkSupercap.html#a0d8d73066c31cef97946103f5101c3c7">rm::device::GkSupercap::GkSupercap</a></div><div class="ttdeci">GkSupercap(hal::CanInterface &amp;can)</div><div class="ttdef"><b>定义</b> gk_supercap.cc:34</div></div>
@@ -191,7 +191,7 @@ $(function(){initNavTree('gk__supercap_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1GkSupercap_html_a92b9f7f96ac4dd2d6265814bbc04a5b6ae5cbca71c61636db1965d5d164165f0b"><div class="ttname"><a href="classrm_1_1device_1_1GkSupercap.html#a92b9f7f96ac4dd2d6265814bbc04a5b6ae5cbca71c61636db1965d5d164165f0b">rm::device::GkSupercap::kCapacitor</a></div><div class="ttdeci">@ kCapacitor</div><div class="ttdoc">电容错误警告(通常为未接电容)</div><div class="ttdef"><b>定义</b> gk_supercap.hpp:50</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1GkSupercap_html_aa064441864d23e407e3639a99be77a79"><div class="ttname"><a href="classrm_1_1device_1_1GkSupercap.html#aa064441864d23e407e3639a99be77a79">rm::device::GkSupercap::RxCallback</a></div><div class="ttdeci">void RxCallback(const hal::CanFrame *msg) override</div><div class="ttdoc">CAN回调函数，解码收到的反馈报文</div><div class="ttdef"><b>定义</b> gk_supercap.cc:50</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1GkSupercap_html_ab7d8ab1f97c8576ecde8b3b93f56b5ba"><div class="ttname"><a href="classrm_1_1device_1_1GkSupercap.html#ab7d8ab1f97c8576ecde8b3b93f56b5ba">rm::device::GkSupercap::Update</a></div><div class="ttdeci">void Update(const TxData &amp;tx_data_)</div><div class="ttdoc">更新超级电容设置</div><div class="ttdef"><b>定义</b> gk_supercap.cc:41</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_html_a287a55f70760f2a0c8cfdacddd9b2d34"><div class="ttname"><a href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">rm::u8</a></div><div class="ttdeci">uint8_t u8</div><div class="ttdef"><b>定义</b> typedefs.hpp:43</div></div>
 <div class="ttc" id="anamespacerm_html_a8f3662a01c5fa99494989944ee6c6157"><div class="ttname"><a href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">rm::u16</a></div><div class="ttdeci">uint16_t u16</div><div class="ttdef"><b>定义</b> typedefs.hpp:44</div></div>
 <div class="ttc" id="anamespacerm_html_abe438454936420638776f339c29718b1"><div class="ttname"><a href="namespacerm.html#abe438454936420638776f339c29718b1">rm::f32</a></div><div class="ttdeci">float f32</div><div class="ttdef"><b>定义</b> typedefs.hpp:52</div></div>
@@ -203,7 +203,7 @@ $(function(){initNavTree('gk__supercap_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_39ff50bc82bc692fce8e78ca26e2d6a0.html">supercap</a></li><li class="navelem"><a href="gk__supercap_8hpp.html">gk_supercap.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="gk__supercap_8hpp.html">gk_supercap.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

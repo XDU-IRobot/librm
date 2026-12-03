@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['h_0',['h',['../classrm_1_1modules_1_1accelMeasurementModel.html#a09baed692adc72694c7a59ebea98347e',1,'rm::modules::accelMeasurementModel']]],
-  ['hal_5ferror_1',['hal_error',['../classrm_1_1hal__error.html#a5c47566f23275d349c2e11db9f6eca3d',1,'rm::hal_error']]],
+  ['hal_5ferror_0',['hal_error',['../classrm_1_1hal__error.html#a5c47566f23275d349c2e11db9f6eca3d',1,'rm::hal_error']]],
+  ['help_1',['help',['../classrm_1_1modules_1_1CliProgramInterface.html#a909af272b24b7db4c4fed9f8b566cb1e',1,'rm::modules::CliProgramInterface::help()'],['../classrm_1_1modules_1_1CanSnifferCliProgram.html#a496189b2b598abbff832e0bebe515851',1,'rm::modules::CanSnifferCliProgram::help()'],['../classrm_1_1modules_1_1CanSendCliProgram.html#aa2a2da41639c6a93c52a9979b0fa2b22',1,'rm::modules::CanSendCliProgram::help()'],['../classrm_1_1modules_1_1DeviceCliProgram.html#a14bf12841a0a06dfb9550175e1fdd14b',1,'rm::modules::DeviceCliProgram::help()']]],
   ['hipnucimu_2',['HipnucImu',['../classrm_1_1device_1_1HipnucImu.html#afa101d2e593b3ef97e0b7524e8688eba',1,'rm::device::HipnucImu::HipnucImu()=delete'],['../classrm_1_1device_1_1HipnucImu.html#a55c3b0c524ea9464cbcbca30492c9e0a',1,'rm::device::HipnucImu::HipnucImu(hal::AsyncReadable &amp;serial)']]],
   ['hipnucimucan_3',['HipnucImuCan',['../classrm_1_1device_1_1HipnucImuCan.html#aac56c2e6fcec498b02068481819b0c71',1,'rm::device::HipnucImuCan::HipnucImuCan(HipnucImuCan &amp;&amp;) noexcept=default'],['../classrm_1_1device_1_1HipnucImuCan.html#a1b6ed7e8bb394783c9fe4a62f3025495',1,'rm::device::HipnucImuCan::HipnucImuCan(hal::CanInterface &amp;can, u8 node_id=1)']]],
   ['hiwonderservo_4',['HiWonderServo',['../classrm_1_1device_1_1HiWonderServo.html#a33ed5869b452b02e4b78fcd8676c75b0',1,'rm::device::HiWonderServo']]],

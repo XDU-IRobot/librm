@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/sensor/znsv6t1.hpp 源文件</title>
+<title>librm: src/librm/device/portable/znsv6t1.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,12 +116,12 @@ $(function(){initNavTree('znsv6t1_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_SENSOR_ZNSV6T1_HPP</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_SENSOR_ZNSV6T1_HPP</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_ZNSV6T1_HPP</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_ZNSV6T1_HPP</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;etl/span.h&gt;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="device_8hpp.html">librm/device/device.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;<a class="code" href="serial_8hpp.html">librm/hal/serial.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
@@ -302,7 +302,7 @@ $(function(){initNavTree('znsv6t1_8hpp_source.html','',''); });
 <div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span> </div>
 <div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>}  <span class="comment">// namespace rm::device</span></div>
 <div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span> </div>
-<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_SENSOR_ZNSV6T1_HPP</span></div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_PORTABLE_ZNSV6T1_HPP</span></div>
 <div class="ttc" id="aclassrm_1_1device_1_1Device_html_a769d2371dac57ae08f5a17948bbdefd6"><div class="ttname"><a href="classrm_1_1device_1_1Device.html#a769d2371dac57ae08f5a17948bbdefd6">rm::device::Device::Device</a></div><div class="ttdeci">Device()</div><div class="ttdef"><b>定义</b> device.cc:42</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1Znsv6T1_html_a13d7d19823b8e67d24c03c684a20d34d"><div class="ttname"><a href="classrm_1_1device_1_1Znsv6T1.html#a13d7d19823b8e67d24c03c684a20d34d">rm::device::Znsv6T1::RequestRawAd</a></div><div class="ttdeci">void RequestRawAd()</div><div class="ttdoc">发送读取 AD 内码值请求（寄存器 0x0002~0x0003，32 位无符号）</div><div class="ttdef"><b>定义</b> znsv6t1.cc:151</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1Znsv6T1_html_a13ec13aec3b9c9d64a12094bcdf0f6a8"><div class="ttname"><a href="classrm_1_1device_1_1Znsv6T1.html#a13ec13aec3b9c9d64a12094bcdf0f6a8">rm::device::Znsv6T1::SetZeroCalibration</a></div><div class="ttdeci">void SetZeroCalibration()</div><div class="ttdoc">零点校准（将 1 写入命令寄存器 0x0016）</div><div class="ttdef"><b>定义</b> znsv6t1.cc:163</div></div>
@@ -363,7 +363,7 @@ $(function(){initNavTree('znsv6t1_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1Znsv6T1_html_af724b2ef34b1770a63e95b1418dde70a"><div class="ttname"><a href="classrm_1_1device_1_1Znsv6T1.html#af724b2ef34b1770a63e95b1418dde70a">rm::device::Znsv6T1::raw_ad</a></div><div class="ttdeci">u32 raw_ad() const</div><div class="ttdoc">获取最近一次读取的 AD 内码值</div><div class="ttdef"><b>定义</b> znsv6t1.hpp:136</div></div>
 <div class="ttc" id="aclassrm_1_1hal_1_1SerialInterface_html"><div class="ttname"><a href="classrm_1_1hal_1_1SerialInterface.html">rm::hal::SerialInterface</a></div><div class="ttdoc">同步写 + 异步读（最常用的嵌入式串口组合）</div><div class="ttdef"><b>定义</b> serial_interface.hpp:145</div></div>
 <div class="ttc" id="adevice_8hpp_html"><div class="ttname"><a href="device_8hpp.html">device.hpp</a></div><div class="ttdoc">驱动框架的设备基类，主要功能为监视设备在线状态</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_html_a1df35482f4a88e1fe1450c7eb4cf4630"><div class="ttname"><a href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">rm::usize</a></div><div class="ttdeci">size_t usize</div><div class="ttdef"><b>定义</b> typedefs.hpp:51</div></div>
 <div class="ttc" id="anamespacerm_html_a287a55f70760f2a0c8cfdacddd9b2d34"><div class="ttname"><a href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">rm::u8</a></div><div class="ttdeci">uint8_t u8</div><div class="ttdef"><b>定义</b> typedefs.hpp:43</div></div>
 <div class="ttc" id="anamespacerm_html_a8f3662a01c5fa99494989944ee6c6157"><div class="ttname"><a href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">rm::u16</a></div><div class="ttdeci">uint16_t u16</div><div class="ttdef"><b>定义</b> typedefs.hpp:44</div></div>
@@ -377,7 +377,7 @@ $(function(){initNavTree('znsv6t1_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_9fcfdcb111b6ce4c5fa85a7697dddfab.html">sensor</a></li><li class="navelem"><a href="znsv6t1_8hpp.html">znsv6t1.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="znsv6t1_8hpp.html">znsv6t1.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

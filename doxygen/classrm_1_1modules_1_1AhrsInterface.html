@@ -101,8 +101,8 @@ $(function(){initNavTree('classrm_1_1modules_1_1AhrsInterface.html','','classrm_
  <div class="center">
   <img src="classrm_1_1modules_1_1AhrsInterface.png" usemap="#rm_3A_3Amodules_3A_3AAhrsInterface_map" alt=""/>
   <map id="rm_3A_3Amodules_3A_3AAhrsInterface_map" name="rm_3A_3Amodules_3A_3AAhrsInterface_map">
-<area href="classrm_1_1modules_1_1EkfAhrs.html" alt="rm::modules::EkfAhrs" shape="rect" coords="0,56,161,80"/>
-<area href="classrm_1_1modules_1_1MahonyAhrs.html" alt="rm::modules::MahonyAhrs" shape="rect" coords="171,56,332,80"/>
+<area href="classrm_1_1modules_1_1MahonyAhrs.html" alt="rm::modules::MahonyAhrs" shape="rect" coords="0,56,192,80"/>
+<area href="classrm_1_1modules_1_1QuaternionEkfAhrs.html" title="基于扩展卡尔曼滤波的四元数姿态解算" alt="rm::modules::QuaternionEkfAhrs" shape="rect" coords="202,56,394,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -113,8 +113,8 @@ Public 成员函数</h2></td></tr>
 <tr class="memdesc:aa514d9e58c167e542a1c4c5903666de1"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新AHRS数据  <br /></td></tr>
 <tr class="memitem:a020f6a89c8c0aeb80d9cce1292877db6" id="r_a020f6a89c8c0aeb80d9cce1292877db6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a020f6a89c8c0aeb80d9cce1292877db6">Update</a> (const <a class="el" href="structrm_1_1modules_1_1ImuData9Dof.html">ImuData9Dof</a> &amp;data)=0</td></tr>
 <tr class="memdesc:a020f6a89c8c0aeb80d9cce1292877db6"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新AHRS数据  <br /></td></tr>
-<tr class="memitem:a3a508dfc05657c271a113ae63d3d76e2" id="r_a3a508dfc05657c271a113ae63d3d76e2"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structrm_1_1modules_1_1EulerAngle.html">EulerAngle</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a508dfc05657c271a113ae63d3d76e2">euler_angle</a> () const =0</td></tr>
-<tr class="memitem:aab7f1c60cd1e465e47f8b945275549c7" id="r_aab7f1c60cd1e465e47f8b945275549c7"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structrm_1_1modules_1_1Quaternion.html">Quaternion</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab7f1c60cd1e465e47f8b945275549c7">quaternion</a> () const =0</td></tr>
+<tr class="memitem:a52ac1b1c3e7e79f9eb91683048bef501" id="r_a52ac1b1c3e7e79f9eb91683048bef501"><td class="memItemLeft" align="right" valign="top">virtual const Eigen::Vector3f &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52ac1b1c3e7e79f9eb91683048bef501">euler_angle</a> () const =0</td></tr>
+<tr class="memitem:a2d5a9c7e47719de5bd70a7dde61fbf22" id="r_a2d5a9c7e47719de5bd70a7dde61fbf22"><td class="memItemLeft" align="right" valign="top">virtual const Eigen::Quaternionf &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d5a9c7e47719de5bd70a7dde61fbf22">quaternion</a> () const =0</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
 <a id="ac8055dff10297d17efb8518162290bfa" name="ac8055dff10297d17efb8518162290bfa"></a>
@@ -143,8 +143,8 @@ Public 成员函数</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
-<a id="a3a508dfc05657c271a113ae63d3d76e2" name="a3a508dfc05657c271a113ae63d3d76e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a508dfc05657c271a113ae63d3d76e2">&#9670;&#160;</a></span>euler_angle()</h2>
+<a id="a52ac1b1c3e7e79f9eb91683048bef501" name="a52ac1b1c3e7e79f9eb91683048bef501"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52ac1b1c3e7e79f9eb91683048bef501">&#9670;&#160;</a></span>euler_angle()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -153,7 +153,7 @@ Public 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual const <a class="el" href="structrm_1_1modules_1_1EulerAngle.html">EulerAngle</a> &amp; rm::modules::AhrsInterface::euler_angle </td>
+          <td class="memname">virtual const Eigen::Vector3f &amp; rm::modules::AhrsInterface::euler_angle </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -165,14 +165,14 @@ Public 成员函数</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>返回</dt><dd>姿态欧拉角 </dd></dl>
+<dl class="section return"><dt>返回</dt><dd>姿态欧拉角，单位为弧度，顺序为 roll(X) pitch(Y) yaw(Z) </dd></dl>
 
-<p>在 <a class="el" href="classrm_1_1modules_1_1EkfAhrs.html#ad9d5d871d0e575b5b4ac5e895e9c58c2">rm::modules::EkfAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#a5469c7842b6f9bcf786a4ec24c1f24ff">rm::modules::MahonyAhrs</a> 内被实现.</p>
+<p>在 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#ad14e307d7089cadfb761b6189fdbabcb">rm::modules::MahonyAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1QuaternionEkfAhrs.html#a2bad12a9cf1bf0609a5c5c59bbd71ab9">rm::modules::QuaternionEkfAhrs</a> 内被实现.</p>
 
 </div>
 </div>
-<a id="aab7f1c60cd1e465e47f8b945275549c7" name="aab7f1c60cd1e465e47f8b945275549c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab7f1c60cd1e465e47f8b945275549c7">&#9670;&#160;</a></span>quaternion()</h2>
+<a id="a2d5a9c7e47719de5bd70a7dde61fbf22" name="a2d5a9c7e47719de5bd70a7dde61fbf22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d5a9c7e47719de5bd70a7dde61fbf22">&#9670;&#160;</a></span>quaternion()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -181,7 +181,7 @@ Public 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual const <a class="el" href="structrm_1_1modules_1_1Quaternion.html">Quaternion</a> &amp; rm::modules::AhrsInterface::quaternion </td>
+          <td class="memname">virtual const Eigen::Quaternionf &amp; rm::modules::AhrsInterface::quaternion </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -193,9 +193,9 @@ Public 成员函数</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>返回</dt><dd>姿态四元数 </dd></dl>
+<dl class="section return"><dt>返回</dt><dd>姿态四元数，机体到世界的旋转 </dd></dl>
 
-<p>在 <a class="el" href="classrm_1_1modules_1_1EkfAhrs.html#ae80bafdf9134035d584943c2d41ea24c">rm::modules::EkfAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#a50ae6252fe2c32bbeba6145a7842d642">rm::modules::MahonyAhrs</a> 内被实现.</p>
+<p>在 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#af74d3e715657c38c60cf094fe6550aec">rm::modules::MahonyAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1QuaternionEkfAhrs.html#acd3b978cfb9327f1d630a391d30deef3">rm::modules::QuaternionEkfAhrs</a> 内被实现.</p>
 
 </div>
 </div>
@@ -230,7 +230,7 @@ Public 成员函数</h2></td></tr>
   </dd>
 </dl>
 
-<p>在 <a class="el" href="classrm_1_1modules_1_1EkfAhrs.html#adfc3cc543650eff18c42fb3d321de26b">rm::modules::EkfAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#a8f5a274077f45f0a31df7a098f800c8e">rm::modules::MahonyAhrs</a> 内被实现.</p>
+<p>在 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#a8f5a274077f45f0a31df7a098f800c8e">rm::modules::MahonyAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1QuaternionEkfAhrs.html#af7be23f8448c1bf853b7c0468e82dfbc">rm::modules::QuaternionEkfAhrs</a> 内被实现.</p>
 
 </div>
 </div>
@@ -265,7 +265,7 @@ Public 成员函数</h2></td></tr>
   </dd>
 </dl>
 
-<p>在 <a class="el" href="classrm_1_1modules_1_1EkfAhrs.html#a5ded0986d606f32c3c6da9ce157db09c">rm::modules::EkfAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#ac16ef9434dc6337a16031fa5d429cdc1">rm::modules::MahonyAhrs</a> 内被实现.</p>
+<p>在 <a class="el" href="classrm_1_1modules_1_1MahonyAhrs.html#ac16ef9434dc6337a16031fa5d429cdc1">rm::modules::MahonyAhrs</a> , 以及 <a class="el" href="classrm_1_1modules_1_1QuaternionEkfAhrs.html#aa66058c5b179e5784a80098ba4d2be36">rm::modules::QuaternionEkfAhrs</a> 内被实现.</p>
 
 </div>
 </div>

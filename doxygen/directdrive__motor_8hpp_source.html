@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/actuator/directdrive_motor.hpp 源文件</title>
+<title>librm: src/librm/device/portable/directdrive_motor.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,16 +116,16 @@ $(function(){initNavTree('directdrive__motor_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#ifndef LIBRM_DEVICE_ACTUATOR_DIRECTDRIVE_MOTOR_HPP</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#define LIBRM_DEVICE_ACTUATOR_DIRECTDRIVE_MOTOR_HPP</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_DIRECTDRIVE_MOTOR_HPP</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_DIRECTDRIVE_MOTOR_HPP</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &lt;unordered_map&gt;</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &lt;cstring&gt;</span></div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &lt;chrono&gt;</span></div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="can__device_8hpp.html">librm/device/can_device.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="can__device_8hpp.html">librm/device/portable/can_device.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">#include &quot;<a class="code" href="can__interface_8hpp.html">librm/hal/can_interface.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#include &quot;<a class="code" href="utils_8hpp.html">librm/modules/utils.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
@@ -380,7 +380,7 @@ $(function(){initNavTree('directdrive__motor_8hpp_source.html','',''); });
 <div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span> </div>
 <div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>}  <span class="comment">// namespace rm::device</span></div>
 <div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span> </div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_ACTUATOR_DIRECTDRIVE_MOTOR_HPP</span></div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_PORTABLE_DIRECTDRIVE_MOTOR_HPP</span></div>
 <div class="ttc" id="acan__device_8hpp_html"><div class="ttname"><a href="can__device_8hpp.html">can_device.hpp</a></div><div class="ttdoc">CAN设备抽象类</div></div>
 <div class="ttc" id="acan__interface_8hpp_html"><div class="ttname"><a href="can__interface_8hpp.html">can_interface.hpp</a></div><div class="ttdoc">CAN的接口类</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1CanDevice_html_ad2f1fe1d83dd5901dce4c469c8c2efb1"><div class="ttname"><a href="classrm_1_1device_1_1CanDevice.html#ad2f1fe1d83dd5901dce4c469c8c2efb1">rm::device::CanDevice::can_</a></div><div class="ttdeci">hal::CanInterface * can_</div><div class="ttdef"><b>定义</b> can_device.hpp:116</div></div>
@@ -409,7 +409,7 @@ $(function(){initNavTree('directdrive__motor_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1DirectDriveMotor_html_abf16ada07442b63cb03d0557e1223b92"><div class="ttname"><a href="classrm_1_1device_1_1DirectDriveMotor.html#abf16ada07442b63cb03d0557e1223b92">rm::device::DirectDriveMotor::pos_rad</a></div><div class="ttdeci">f32 pos_rad() const</div><div class="ttdef"><b>定义</b> directdrive_motor.hpp:289</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1DirectDriveMotor_html_accc943190a00ccb07ea2035785ad443a"><div class="ttname"><a href="classrm_1_1device_1_1DirectDriveMotor.html#accc943190a00ccb07ea2035785ad443a">rm::device::DirectDriveMotor::encoder</a></div><div class="ttdeci">u16 encoder() const</div><div class="ttdef"><b>定义</b> directdrive_motor.hpp:287</div></div>
 <div class="ttc" id="aclassrm_1_1hal_1_1CanInterface_html"><div class="ttname"><a href="classrm_1_1hal_1_1CanInterface.html">rm::hal::CanInterface</a></div><div class="ttdoc">CAN接口类</div><div class="ttdef"><b>定义</b> can_interface.hpp:91</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_1_1device_html_a09c7ea6c3cbe688e5936931e1665b94ea22f7e05f35e7f25d5f24304feb24bee8"><div class="ttname"><a href="namespacerm_1_1device.html#a09c7ea6c3cbe688e5936931e1665b94ea22f7e05f35e7f25d5f24304feb24bee8">rm::device::DmMotorControlMode::kSpeed</a></div><div class="ttdeci">@ kSpeed</div><div class="ttdef"><b>定义</b> dm_motor.hpp:62</div></div>
 <div class="ttc" id="anamespacerm_html_a1df35482f4a88e1fe1450c7eb4cf4630"><div class="ttname"><a href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">rm::usize</a></div><div class="ttdeci">size_t usize</div><div class="ttdef"><b>定义</b> typedefs.hpp:51</div></div>
 <div class="ttc" id="anamespacerm_html_a287a55f70760f2a0c8cfdacddd9b2d34"><div class="ttname"><a href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">rm::u8</a></div><div class="ttdeci">uint8_t u8</div><div class="ttdef"><b>定义</b> typedefs.hpp:43</div></div>
@@ -486,7 +486,7 @@ $(function(){initNavTree('directdrive__motor_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_a5828826e2414dc98d48f4718a622200.html">actuator</a></li><li class="navelem"><a href="directdrive__motor_8hpp.html">directdrive_motor.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="directdrive__motor_8hpp.html">directdrive_motor.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>librm: src/librm/device/sensor/hipnuc_imu.hpp 源文件</title>
+<title>librm: src/librm/device/portable/hipnuc_imu.hpp 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -116,13 +116,13 @@ $(function(){initNavTree('hipnuc__imu_8hpp_source.html','',''); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_SENSOR_HIPNUC_IMU_HPP</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_SENSOR_HIPNUC_IMU_HPP</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#ifndef LIBRM_DEVICE_PORTABLE_HIPNUC_IMU_HPP</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LIBRM_DEVICE_PORTABLE_HIPNUC_IMU_HPP</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;hipnuc/hipnuc_dec.h&gt;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &lt;etl/span.h&gt;</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;<a class="code" href="serial_8hpp.html">librm/hal/serial.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="device_8hpp.html">librm/device/device.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
@@ -225,7 +225,7 @@ $(function(){initNavTree('hipnuc__imu_8hpp_source.html','',''); });
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>}  <span class="comment">// namespace rm::device</span></div>
 <div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span> </div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_SENSOR_HIPNUC_IMU_HPP</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_PORTABLE_HIPNUC_IMU_HPP</span></div>
 <div class="ttc" id="aclassrm_1_1device_1_1Device_html_a769d2371dac57ae08f5a17948bbdefd6"><div class="ttname"><a href="classrm_1_1device_1_1Device.html#a769d2371dac57ae08f5a17948bbdefd6">rm::device::Device::Device</a></div><div class="ttdeci">Device()</div><div class="ttdef"><b>定义</b> device.cc:42</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1HipnucImu_html_a0f9712fccea146d01d0f26b3bda75902"><div class="ttname"><a href="classrm_1_1device_1_1HipnucImu.html#a0f9712fccea146d01d0f26b3bda75902">rm::device::HipnucImu::mag_y</a></div><div class="ttdeci">f32 mag_y() const</div><div class="ttdef"><b>定义</b> hipnuc_imu.hpp:86</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1HipnucImu_html_a12d8d58625959a302a584787595906c2"><div class="ttname"><a href="classrm_1_1device_1_1HipnucImu.html#a12d8d58625959a302a584787595906c2">rm::device::HipnucImu::quat_x</a></div><div class="ttdeci">f32 quat_x() const</div><div class="ttdef"><b>定义</b> hipnuc_imu.hpp:96</div></div>
@@ -254,7 +254,7 @@ $(function(){initNavTree('hipnuc__imu_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1HipnucImu_html_afb8b1cacdbece367591d1455d62bf488"><div class="ttname"><a href="classrm_1_1device_1_1HipnucImu.html#afb8b1cacdbece367591d1455d62bf488">rm::device::HipnucImu::acc_z</a></div><div class="ttdeci">f32 acc_z() const</div><div class="ttdef"><b>定义</b> hipnuc_imu.hpp:77</div></div>
 <div class="ttc" id="aclassrm_1_1hal_1_1AsyncReadable_html"><div class="ttname"><a href="classrm_1_1hal_1_1AsyncReadable.html">rm::hal::AsyncReadable</a></div><div class="ttdoc">异步读接口</div><div class="ttdef"><b>定义</b> serial_interface.hpp:118</div></div>
 <div class="ttc" id="adevice_8hpp_html"><div class="ttname"><a href="device_8hpp.html">device.hpp</a></div><div class="ttdoc">驱动框架的设备基类，主要功能为监视设备在线状态</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_html_a287a55f70760f2a0c8cfdacddd9b2d34"><div class="ttname"><a href="namespacerm.html#a287a55f70760f2a0c8cfdacddd9b2d34">rm::u8</a></div><div class="ttdeci">uint8_t u8</div><div class="ttdef"><b>定义</b> typedefs.hpp:43</div></div>
 <div class="ttc" id="anamespacerm_html_a84a0841eb16500b4c863280974adffc8"><div class="ttname"><a href="namespacerm.html#a84a0841eb16500b4c863280974adffc8">rm::i8</a></div><div class="ttdeci">int8_t i8</div><div class="ttdef"><b>定义</b> typedefs.hpp:47</div></div>
 <div class="ttc" id="anamespacerm_html_a8f3662a01c5fa99494989944ee6c6157"><div class="ttname"><a href="namespacerm.html#a8f3662a01c5fa99494989944ee6c6157">rm::u16</a></div><div class="ttdeci">uint16_t u16</div><div class="ttdef"><b>定义</b> typedefs.hpp:44</div></div>
@@ -268,7 +268,7 @@ $(function(){initNavTree('hipnuc__imu_8hpp_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_9fcfdcb111b6ce4c5fa85a7697dddfab.html">sensor</a></li><li class="navelem"><a href="hipnuc__imu_8hpp.html">hipnuc_imu.hpp</a></li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_88bd29c3a8086e73f60b54e5300eb9e2.html">librm</a></li><li class="navelem"><a href="dir_e8cded2b3f09657169024877e246b3be.html">device</a></li><li class="navelem"><a href="dir_511bf20a1cbf761df94a91af9f0c40fd.html">portable</a></li><li class="navelem"><a href="hipnuc__imu_8hpp.html">hipnuc_imu.hpp</a></li>
     <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

@@ -14,7 +14,6 @@ var namespacerm_1_1hal =
     [ "SerialInterface", "classrm_1_1hal_1_1SerialInterface.html", null ],
     [ "AsyncTxSyncRxSerialInterface", "classrm_1_1hal_1_1AsyncTxSyncRxSerialInterface.html", null ],
     [ "AsyncSerialInterface", "classrm_1_1hal_1_1AsyncSerialInterface.html", null ],
-    [ "SpiInterface", "classrm_1_1hal_1_1SpiInterface.html", "classrm_1_1hal_1_1SpiInterface" ],
     [ "PollingTimer", "classrm_1_1hal_1_1PollingTimer.html", "classrm_1_1hal_1_1PollingTimer" ],
     [ "TimerInterface", "classrm_1_1hal_1_1TimerInterface.html", "classrm_1_1hal_1_1TimerInterface" ],
     [ "CanFrameObserver", "namespacerm_1_1hal.html#a1e8b6d153695e59a727ec0961748d6a6", null ],

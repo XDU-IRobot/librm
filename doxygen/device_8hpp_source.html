@@ -127,8 +127,8 @@ $(function(){initNavTree('device_8hpp_source.html','',''); });
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &lt;etl/delegate.h&gt;</span></div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &lt;etl/string.h&gt;</span></div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="core_2exception_8hpp.html">librm/core/exception.hpp</a>&quot;</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/core/typedefs.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="exception_8hpp.html">librm/exception.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="typedefs_8hpp.html">librm/typedefs.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacerm_1_1device.html">rm::device</a> {</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
@@ -209,9 +209,9 @@ $(function(){initNavTree('device_8hpp_source.html','',''); });
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno"><a class="line" href="classrm_1_1device_1_1DeviceManager.html#add762023b018255578bca6fe66b08c32">  174</a></span>  <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#add762023b018255578bca6fe66b08c32">DeviceManager</a>() = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
 <div class="foldopen" id="foldopen00176" data-start="{" data-end="}">
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno"><a class="line" href="classrm_1_1device_1_1DeviceManager.html#a6865d8efef5b79852f116974a4df33f8">  176</a></span>  <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a6865d8efef5b79852f116974a4df33f8">DeviceManager</a>(std::initializer_list&lt;Device *&gt; devices) {</div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <span class="keywordflow">if</span> (devices.size() &lt;= MaxDevices) {</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>      <span class="keywordflow">for</span> (<span class="keyword">auto</span> *<a class="code hl_namespace" href="namespacerm_1_1device.html">device</a> : devices) {</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno"><a class="line" href="classrm_1_1device_1_1DeviceManager.html#a6865d8efef5b79852f116974a4df33f8">  176</a></span>  <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a6865d8efef5b79852f116974a4df33f8">DeviceManager</a>(std::initializer_list&lt;Device *&gt; <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>) {</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>.size() &lt;= MaxDevices) {</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>      <span class="keywordflow">for</span> (<span class="keyword">auto</span> *<a class="code hl_namespace" href="namespacerm_1_1device.html">device</a> : <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>) {</div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>        devices_.push_back({<a class="code hl_namespace" href="namespacerm_1_1device.html">device</a>, <a class="code hl_enumvalue" href="classrm_1_1device_1_1Device.html#a16a7bedc3fb137033e1537713d3626bca2cf6355bab3eb1cb9e9a730e0345efe5">Device::kUnknown</a>});  <span class="comment">// 初始状态为未知</span></div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>      }</div>
 <div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    } <span class="keywordflow">else</span> {</div>
@@ -323,9 +323,9 @@ $(function(){initNavTree('device_8hpp_source.html','',''); });
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    };</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span> </div>
 <div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    <span class="comment">// 辅助函数2：追加一类设备列表（&quot;Offline: dev1, dev2; &quot;）</span></div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    <span class="keyword">auto</span> append_device_category = [&amp;](<span class="keyword">const</span> etl::vector&lt;Device *, MaxDevices&gt; &amp;devices,</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    <span class="keyword">auto</span> append_device_category = [&amp;](<span class="keyword">const</span> etl::vector&lt;Device *, MaxDevices&gt; &amp;<a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>,</div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>                                      <span class="keyword">const</span> <span class="keywordtype">char</span> *category_name) -&gt; <span class="keywordtype">bool</span> {</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>      <span class="keywordflow">if</span> (devices.empty()) {</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>      <span class="keywordflow">if</span> (<a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>.empty()) {</div>
 <div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;  <span class="comment">// 这个类别没有设备，继续下一个</span></div>
 <div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>      }</div>
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span> </div>
@@ -338,11 +338,11 @@ $(function(){initNavTree('device_8hpp_source.html','',''); });
 <div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>      }</div>
 <div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span> </div>
 <div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>      <span class="comment">// 设备名称列表</span></div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>      <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; devices.size(); ++i) {</div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>        <span class="keywordflow">if</span> (!try_append(devices[i]-&gt;name().c_str())) {</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>      <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>.size(); ++i) {</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>        <span class="keywordflow">if</span> (!try_append(<a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>[i]-&gt;name().c_str())) {</div>
 <div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>          <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>        }</div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>        <span class="keywordflow">if</span> (i &lt; devices.size() - 1) {</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>        <span class="keywordflow">if</span> (i &lt; <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>.size() - 1) {</div>
 <div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>          <span class="keywordflow">if</span> (!try_append(<span class="stringliteral">&quot;, &quot;</span>)) {</div>
 <div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>          }</div>
@@ -363,32 +363,37 @@ $(function(){initNavTree('device_8hpp_source.html','',''); });
 </div>
 <div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span></div>
 <div class="line"><a id="l00343" name="l00343"></a><span class="lineno"><a class="line" href="classrm_1_1device_1_1DeviceManager.html#a6d6659766072d258fc8402006f77bffe">  343</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a6d6659766072d258fc8402006f77bffe">all_device_ok</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> all_device_ok_; }</div>
-<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span> </div>
-<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span> <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>  <span class="keyword">struct </span>DeviceEntry {</div>
-<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>    <a class="code hl_class" href="classrm_1_1device_1_1Device.html">Device</a> *<a class="code hl_namespace" href="namespacerm_1_1device.html">device</a>{<span class="keyword">nullptr</span>};                       </div>
-<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>    <a class="code hl_enumeration" href="classrm_1_1device_1_1Device.html#a16a7bedc3fb137033e1537713d3626bc">Device::Status</a> prev_status{<a class="code hl_enumvalue" href="classrm_1_1device_1_1Device.html#a16a7bedc3fb137033e1537713d3626bca2cf6355bab3eb1cb9e9a730e0345efe5">Device::kUnknown</a>};  </div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>  };</div>
-<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span> </div>
-<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>  <span class="keyword">constexpr</span> <span class="keyword">static</span> <a class="code hl_typedef" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> kMaxCallbacks = 4;  </div>
-<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span> </div>
-<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>  <span class="keywordtype">bool</span> all_device_ok_{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>  etl::vector&lt;CallbackType, kMaxCallbacks&gt; status_change_callbacks_;</div>
-<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>  etl::vector&lt;DeviceEntry, MaxDevices&gt; devices_;</div>
-<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span> </div>
-<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>  <span class="comment">// 按状态分类的设备列表</span></div>
-<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>  etl::vector&lt;Device *, MaxDevices&gt; offline_devices_;</div>
-<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>  etl::vector&lt;Device *, MaxDevices&gt; fault_devices_;</div>
-<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>  etl::vector&lt;Device *, MaxDevices&gt; ok_devices_;</div>
-<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>  etl::vector&lt;Device *, MaxDevices&gt; unknown_devices_;</div>
-<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>};</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span></div>
+<div class="foldopen" id="foldopen00348" data-start="{" data-end="};">
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno"><a class="line" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html">  348</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html">DeviceEntry</a> {</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno"><a class="line" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#a2bfc267f2e38f7ee957ee3eb80a03c78">  349</a></span>    <a class="code hl_class" href="classrm_1_1device_1_1Device.html">Device</a> *<a class="code hl_variable" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#a2bfc267f2e38f7ee957ee3eb80a03c78">device</a>{<span class="keyword">nullptr</span>};                       </div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno"><a class="line" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#a1c189963e5a4cdd75caaf2ef2bb6dcba">  350</a></span>    <a class="code hl_enumeration" href="classrm_1_1device_1_1Device.html#a16a7bedc3fb137033e1537713d3626bc">Device::Status</a> <a class="code hl_variable" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#a1c189963e5a4cdd75caaf2ef2bb6dcba">prev_status</a>{<a class="code hl_enumvalue" href="classrm_1_1device_1_1Device.html#a16a7bedc3fb137033e1537713d3626bca2cf6355bab3eb1cb9e9a730e0345efe5">Device::kUnknown</a>};  </div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>  };</div>
 </div>
-<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span> </div>
-<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>}  <span class="comment">// namespace rm::device</span></div>
-<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span> </div>
-<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_DEVICE_HPP</span></div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span></div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno"><a class="line" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">  356</a></span>  <span class="keyword">const</span> etl::vector&lt;DeviceEntry, MaxDevices&gt; &amp;<a class="code hl_function" href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> devices_; }</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span> </div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span> <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>  <span class="keyword">constexpr</span> <span class="keyword">static</span> <a class="code hl_typedef" href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">usize</a> kMaxCallbacks = 4;  </div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span> </div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>  <span class="keywordtype">bool</span> all_device_ok_{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>  etl::vector&lt;CallbackType, kMaxCallbacks&gt; status_change_callbacks_;</div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>  etl::vector&lt;DeviceEntry, MaxDevices&gt; devices_;</div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span> </div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>  <span class="comment">// 按状态分类的设备列表</span></div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>  etl::vector&lt;Device *, MaxDevices&gt; offline_devices_;</div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>  etl::vector&lt;Device *, MaxDevices&gt; fault_devices_;</div>
+<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>  etl::vector&lt;Device *, MaxDevices&gt; ok_devices_;</div>
+<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>  etl::vector&lt;Device *, MaxDevices&gt; unknown_devices_;</div>
+<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span>};</div>
+</div>
+<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span> </div>
+<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>}  <span class="comment">// namespace rm::device</span></div>
+<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span> </div>
+<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span><span class="preprocessor">#endif  </span><span class="comment">// LIBRM_DEVICE_DEVICE_HPP</span></div>
 <div class="ttc" id="aclassrm_1_1device_1_1DeviceManager_html_a0a6c93c8e9dc8312ae38e7b92bce3330"><div class="ttname"><a href="classrm_1_1device_1_1DeviceManager.html#a0a6c93c8e9dc8312ae38e7b92bce3330">rm::device::DeviceManager::GetSummaryString</a></div><div class="ttdeci">etl::string&lt; MaxSummaryStringLength &gt; GetSummaryString() const</div><div class="ttdoc">获取设备状态摘要字符串</div><div class="ttdef"><b>定义</b> device.hpp:281</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1DeviceManager_html_a14e3d01305a6c20aa54a8585edbf1d95"><div class="ttname"><a href="classrm_1_1device_1_1DeviceManager.html#a14e3d01305a6c20aa54a8585edbf1d95">rm::device::DeviceManager::GetDeviceListByStatus</a></div><div class="ttdeci">const etl::vector&lt; Device *, MaxDevices &gt; &amp; GetDeviceListByStatus(Device::Status status) const</div><div class="ttdoc">根据状态获取设备列表</div><div class="ttdef"><b>定义</b> device.hpp:260</div></div>
+<div class="ttc" id="aclassrm_1_1device_1_1DeviceManager_html_a57c6a236aa0beca9d74f932dbe8d0489"><div class="ttname"><a href="classrm_1_1device_1_1DeviceManager.html#a57c6a236aa0beca9d74f932dbe8d0489">rm::device::DeviceManager::devices</a></div><div class="ttdeci">const etl::vector&lt; DeviceEntry, MaxDevices &gt; &amp; devices() const</div><div class="ttdef"><b>定义</b> device.hpp:356</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1DeviceManager_html_a6865d8efef5b79852f116974a4df33f8"><div class="ttname"><a href="classrm_1_1device_1_1DeviceManager.html#a6865d8efef5b79852f116974a4df33f8">rm::device::DeviceManager::DeviceManager</a></div><div class="ttdeci">DeviceManager(std::initializer_list&lt; Device * &gt; devices)</div><div class="ttdef"><b>定义</b> device.hpp:176</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1DeviceManager_html_a6b272e39a4a2d23058fc84c3cf0f35f2"><div class="ttname"><a href="classrm_1_1device_1_1DeviceManager.html#a6b272e39a4a2d23058fc84c3cf0f35f2">rm::device::DeviceManager::operator&lt;&lt;</a></div><div class="ttdeci">DeviceManager &amp; operator&lt;&lt;(Device *device)</div><div class="ttdef"><b>定义</b> device.hpp:186</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1DeviceManager_html_a6d6659766072d258fc8402006f77bffe"><div class="ttname"><a href="classrm_1_1device_1_1DeviceManager.html#a6d6659766072d258fc8402006f77bffe">rm::device::DeviceManager::all_device_ok</a></div><div class="ttdeci">bool all_device_ok() const</div><div class="ttdef"><b>定义</b> device.hpp:343</div></div>
@@ -416,11 +421,14 @@ $(function(){initNavTree('device_8hpp_source.html','',''); });
 <div class="ttc" id="aclassrm_1_1device_1_1VirtualDevice_html"><div class="ttname"><a href="classrm_1_1device_1_1VirtualDevice.html">rm::device::VirtualDevice</a></div><div class="ttdoc">在某些需要监视软件状态的场景下可以使用这个类来充当一个简单的“虚拟设备”，比如监视某个算法模块的状态，或者监视一个硬件设备的子系统状态（比如电机的温度状态），等等</div><div class="ttdef"><b>定义</b> device.hpp:152</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1VirtualDevice_html_a769d2371dac57ae08f5a17948bbdefd6"><div class="ttname"><a href="classrm_1_1device_1_1VirtualDevice.html#a769d2371dac57ae08f5a17948bbdefd6">rm::device::VirtualDevice::Device</a></div><div class="ttdeci">Device()</div><div class="ttdef"><b>定义</b> device.cc:42</div></div>
 <div class="ttc" id="aclassrm_1_1device_1_1VirtualDevice_html_aa188bb36d49f7f48d0a98f9849f83c71"><div class="ttname"><a href="classrm_1_1device_1_1VirtualDevice.html#aa188bb36d49f7f48d0a98f9849f83c71">rm::device::VirtualDevice::~VirtualDevice</a></div><div class="ttdeci">~VirtualDevice() override=default</div></div>
-<div class="ttc" id="acore_2exception_8hpp_html"><div class="ttname"><a href="core_2exception_8hpp.html">exception.hpp</a></div><div class="ttdoc">异常处理</div></div>
-<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> directdrive_motor.cc:37</div></div>
+<div class="ttc" id="aexception_8hpp_html"><div class="ttname"><a href="exception_8hpp.html">exception.hpp</a></div><div class="ttdoc">异常处理</div></div>
+<div class="ttc" id="anamespacerm_1_1device_html"><div class="ttname"><a href="namespacerm_1_1device.html">rm::device</a></div><div class="ttdef"><b>定义</b> device.cc:32</div></div>
 <div class="ttc" id="anamespacerm_html_a0863ccbdab2c54f662053f0496ed09f4"><div class="ttname"><a href="namespacerm.html#a0863ccbdab2c54f662053f0496ed09f4">rm::u64</a></div><div class="ttdeci">uint64_t u64</div><div class="ttdef"><b>定义</b> typedefs.hpp:46</div></div>
 <div class="ttc" id="anamespacerm_html_a1df35482f4a88e1fe1450c7eb4cf4630"><div class="ttname"><a href="namespacerm.html#a1df35482f4a88e1fe1450c7eb4cf4630">rm::usize</a></div><div class="ttdeci">size_t usize</div><div class="ttdef"><b>定义</b> typedefs.hpp:51</div></div>
 <div class="ttc" id="anamespacerm_html_ac948acc594f27343ce59b3ac31c2cacd"><div class="ttname"><a href="namespacerm.html#ac948acc594f27343ce59b3ac31c2cacd">rm::Throw</a></div><div class="ttdeci">void Throw(__attribute__((__unused__)) const T &amp;e)</div><div class="ttdoc">抛出异常</div><div class="ttdef"><b>定义</b> exception.hpp:88</div></div>
+<div class="ttc" id="astructrm_1_1device_1_1DeviceManager_1_1DeviceEntry_html"><div class="ttname"><a href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html">rm::device::DeviceManager::DeviceEntry</a></div><div class="ttdoc">设备条目，封装设备指针和其上一次的状态</div><div class="ttdef"><b>定义</b> device.hpp:348</div></div>
+<div class="ttc" id="astructrm_1_1device_1_1DeviceManager_1_1DeviceEntry_html_a1c189963e5a4cdd75caaf2ef2bb6dcba"><div class="ttname"><a href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#a1c189963e5a4cdd75caaf2ef2bb6dcba">rm::device::DeviceManager::DeviceEntry::prev_status</a></div><div class="ttdeci">Device::Status prev_status</div><div class="ttdoc">上一次的设备状态，用于检测状态变化</div><div class="ttdef"><b>定义</b> device.hpp:350</div></div>
+<div class="ttc" id="astructrm_1_1device_1_1DeviceManager_1_1DeviceEntry_html_a2bfc267f2e38f7ee957ee3eb80a03c78"><div class="ttname"><a href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#a2bfc267f2e38f7ee957ee3eb80a03c78">rm::device::DeviceManager::DeviceEntry::device</a></div><div class="ttdeci">Device * device</div><div class="ttdoc">设备指针</div><div class="ttdef"><b>定义</b> device.hpp:349</div></div>
 <div class="ttc" id="atypedefs_8hpp_html"><div class="ttname"><a href="typedefs_8hpp.html">typedefs.hpp</a></div><div class="ttdoc">全局数据类型定义</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

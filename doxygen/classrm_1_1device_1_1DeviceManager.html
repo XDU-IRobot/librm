@@ -99,10 +99,15 @@ $(function(){initNavTree('classrm_1_1device_1_1DeviceManager.html','','classrm_1
 
 <p><code>#include &lt;<a class="el" href="device_8hpp_source.html">device.hpp</a>&gt;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:DeviceEntry" id="r_DeviceEntry"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html">DeviceEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">设备条目，封装设备指针和其上一次的状态  <a href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html#details">更多...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:add762023b018255578bca6fe66b08c32" id="r_add762023b018255578bca6fe66b08c32"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add762023b018255578bca6fe66b08c32">DeviceManager</a> ()=default</td></tr>
-<tr class="memitem:a6865d8efef5b79852f116974a4df33f8" id="r_a6865d8efef5b79852f116974a4df33f8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6865d8efef5b79852f116974a4df33f8">DeviceManager</a> (std::initializer_list&lt; <a class="el" href="classrm_1_1device_1_1Device.html">Device</a> * &gt; devices)</td></tr>
+<tr class="memitem:a6865d8efef5b79852f116974a4df33f8" id="r_a6865d8efef5b79852f116974a4df33f8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6865d8efef5b79852f116974a4df33f8">DeviceManager</a> (std::initializer_list&lt; <a class="el" href="classrm_1_1device_1_1Device.html">Device</a> * &gt; <a class="el" href="#a57c6a236aa0beca9d74f932dbe8d0489">devices</a>)</td></tr>
 <tr class="memitem:a6b272e39a4a2d23058fc84c3cf0f35f2" id="r_a6b272e39a4a2d23058fc84c3cf0f35f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#add762023b018255578bca6fe66b08c32">DeviceManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b272e39a4a2d23058fc84c3cf0f35f2">operator&lt;&lt;</a> (<a class="el" href="classrm_1_1device_1_1Device.html">Device</a> *<a class="el" href="namespacerm_1_1device.html">device</a>)</td></tr>
 <tr class="memitem:aea8f9ba1e65e723563ee19dac34bba4d" id="r_aea8f9ba1e65e723563ee19dac34bba4d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea8f9ba1e65e723563ee19dac34bba4d">Update</a> ()</td></tr>
 <tr class="memdesc:aea8f9ba1e65e723563ee19dac34bba4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新所有设备的在线状态  <br /></td></tr>
@@ -113,6 +118,7 @@ Public 成员函数</h2></td></tr>
 <tr class="memitem:a0a6c93c8e9dc8312ae38e7b92bce3330" id="r_a0a6c93c8e9dc8312ae38e7b92bce3330"><td class="memItemLeft" align="right" valign="top">etl::string&lt; MaxSummaryStringLength &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a6c93c8e9dc8312ae38e7b92bce3330">GetSummaryString</a> () const</td></tr>
 <tr class="memdesc:a0a6c93c8e9dc8312ae38e7b92bce3330"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取设备状态摘要字符串  <br /></td></tr>
 <tr class="memitem:a6d6659766072d258fc8402006f77bffe" id="r_a6d6659766072d258fc8402006f77bffe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d6659766072d258fc8402006f77bffe">all_device_ok</a> () const</td></tr>
+<tr class="memitem:a57c6a236aa0beca9d74f932dbe8d0489" id="r_a57c6a236aa0beca9d74f932dbe8d0489"><td class="memItemLeft" align="right" valign="top">const etl::vector&lt; <a class="el" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html">DeviceEntry</a>, MaxDevices &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57c6a236aa0beca9d74f932dbe8d0489">devices</a> () const</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;size_t MaxDevices, bool UseStdFunctionCallback = true, size_t MaxSummaryStringLength = 512&gt;<br />
@@ -206,6 +212,34 @@ template&lt;size_t MaxDevices, bool UseStdFunctionCallback = true, size_t MaxSum
 </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>返回</dt><dd>所有设备是否在线且正常工作 </dd></dl>
+
+</div>
+</div>
+<a id="a57c6a236aa0beca9d74f932dbe8d0489" name="a57c6a236aa0beca9d74f932dbe8d0489"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57c6a236aa0beca9d74f932dbe8d0489">&#9670;&#160;</a></span>devices()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t MaxDevices, bool UseStdFunctionCallback = true, size_t MaxSummaryStringLength = 512&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const etl::vector&lt; <a class="el" href="structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html">DeviceEntry</a>, MaxDevices &gt; &amp; <a class="el" href="classrm_1_1device_1_1DeviceManager.html">rm::device::DeviceManager</a>&lt; MaxDevices, UseStdFunctionCallback, MaxSummaryStringLength &gt;::devices </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>按注册顺序排列的设备列表 </dd></dl>
 
 </div>
 </div>

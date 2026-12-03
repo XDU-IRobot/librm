@@ -104,13 +104,8 @@ $(function(){initNavTree('namespacerm_1_1hal_1_1stm32.html','',''); });
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">bxCAN类库  <a href="classrm_1_1hal_1_1stm32_1_1BxCan.html#details">更多...</a><br /></td></tr>
 <tr class="memitem:Pin" id="r_Pin"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1Pin.html">Pin</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPIO引脚类  <a href="classrm_1_1hal_1_1stm32_1_1Pin.html#details">更多...</a><br /></td></tr>
-<tr class="memitem:I2cDevice" id="r_I2cDevice"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1I2cDevice.html">I2cDevice</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">I2C设备  <a href="classrm_1_1hal_1_1stm32_1_1I2cDevice.html#details">更多...</a><br /></td></tr>
 <tr class="memitem:Mcp2515" id="r_Mcp2515"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1Mcp2515.html">Mcp2515</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">基于HAL SPI + EXTI中断的MCP2515 CAN控制器封装  <a href="classrm_1_1hal_1_1stm32_1_1Mcp2515.html#details">更多...</a><br /></td></tr>
-<tr class="memitem:Spi" id="r_Spi"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1Spi.html">Spi</a></td></tr>
-<tr class="memitem:SpiDevice" id="r_SpiDevice"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1SpiDevice.html">SpiDevice</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">SPI设备基类  <a href="classrm_1_1hal_1_1stm32_1_1SpiDevice.html#details">更多...</a><br /></td></tr>
 <tr class="memitem:Timer" id="r_Timer"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1Timer.html">Timer</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">基于TIM更新中断实现的定时器。  <a href="classrm_1_1hal_1_1stm32_1_1Timer.html#details">更多...</a><br /></td></tr>
 <tr class="memitem:UartBase" id="r_UartBase"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1hal_1_1stm32_1_1UartBase.html">UartBase</a></td></tr>
@@ -123,6 +118,8 @@ $(function(){initNavTree('namespacerm_1_1hal_1_1stm32.html','',''); });
 <tr class="memdesc:aec4aab6c7a6c8e98e4068e4130b92f8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">根据CAN实例地址获取bxcan_instances数组索引  <br /></td></tr>
 <tr class="memitem:a48ed7a3622bd56bb9a20571ba1cc61e2" id="r_a48ed7a3622bd56bb9a20571ba1cc61e2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48ed7a3622bd56bb9a20571ba1cc61e2">CanRxFifo0MsgPendingCallback</a> (CAN_HandleTypeDef *hcan)</td></tr>
 <tr class="memdesc:a48ed7a3622bd56bb9a20571ba1cc61e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">注册给HAL库的CAN接收回调函数  <br /></td></tr>
+<tr class="memitem:aed47ba8fc70c9072f93672a7343e6984" id="r_aed47ba8fc70c9072f93672a7343e6984"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed47ba8fc70c9072f93672a7343e6984">Reboot</a> ()</td></tr>
+<tr class="memdesc:aed47ba8fc70c9072f93672a7343e6984"><td class="mdescLeft">&#160;</td><td class="mdescRight">重启STM32。  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">函数说明</h2>
 <a id="aec4aab6c7a6c8e98e4068e4130b92f8b" name="aec4aab6c7a6c8e98e4068e4130b92f8b"></a>
@@ -173,6 +170,25 @@ $(function(){initNavTree('namespacerm_1_1hal_1_1stm32.html','',''); });
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="aed47ba8fc70c9072f93672a7343e6984" name="aed47ba8fc70c9072f93672a7343e6984"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed47ba8fc70c9072f93672a7343e6984">&#9670;&#160;</a></span>Reboot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rm::hal::stm32::Reboot </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>重启STM32。 </p>
 
 </div>
 </div>

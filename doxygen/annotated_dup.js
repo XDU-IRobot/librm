@@ -1,10 +1,11 @@
 var annotated_dup =
 [
     [ "rm", "namespacerm.html", [
-      [ "detail", "namespacerm_1_1detail.html", [
-        [ "NonCopyable", "classrm_1_1detail_1_1NonCopyable.html", "classrm_1_1detail_1_1NonCopyable" ]
-      ] ],
       [ "device", "namespacerm_1_1device.html", [
+        [ "Device", "classrm_1_1device_1_1Device.html", "classrm_1_1device_1_1Device" ],
+        [ "VirtualDevice", "classrm_1_1device_1_1VirtualDevice.html", "classrm_1_1device_1_1VirtualDevice" ],
+        [ "DeviceManager", "classrm_1_1device_1_1DeviceManager.html", "classrm_1_1device_1_1DeviceManager" ],
+        [ "CanDevice", "classrm_1_1device_1_1CanDevice.html", "classrm_1_1device_1_1CanDevice" ],
         [ "DirectDriveMotor", "classrm_1_1device_1_1DirectDriveMotor.html", "classrm_1_1device_1_1DirectDriveMotor" ],
         [ "DjiMotorBase", "classrm_1_1device_1_1DjiMotorBase.html", "classrm_1_1device_1_1DjiMotorBase" ],
         [ "DjiMotor", "classrm_1_1device_1_1DjiMotor.html", "classrm_1_1device_1_1DjiMotor" ],
@@ -13,44 +14,51 @@ var annotated_dup =
         [ "DmMotorSettings&lt; DmMotorControlMode::kSpeedPosition &gt;", "structrm_1_1device_1_1DmMotorSettings_3_01DmMotorControlMode_1_1kSpeedPosition_01_4.html", "structrm_1_1device_1_1DmMotorSettings_3_01DmMotorControlMode_1_1kSpeedPosition_01_4" ],
         [ "DmMotorSettings&lt; DmMotorControlMode::kMit &gt;", "structrm_1_1device_1_1DmMotorSettings_3_01DmMotorControlMode_1_1kMit_01_4.html", "structrm_1_1device_1_1DmMotorSettings_3_01DmMotorControlMode_1_1kMit_01_4" ],
         [ "DmMotor", "classrm_1_1device_1_1DmMotor.html", "classrm_1_1device_1_1DmMotor" ],
+        [ "DR16", "classrm_1_1device_1_1DR16.html", "classrm_1_1device_1_1DR16" ],
+        [ "GkSupercap", "classrm_1_1device_1_1GkSupercap.html", "classrm_1_1device_1_1GkSupercap" ],
         [ "Go8010Motor", "classrm_1_1device_1_1Go8010Motor.html", "classrm_1_1device_1_1Go8010Motor" ],
+        [ "HipnucImu", "classrm_1_1device_1_1HipnucImu.html", "classrm_1_1device_1_1HipnucImu" ],
+        [ "HipnucImuCan", "classrm_1_1device_1_1HipnucImuCan.html", "classrm_1_1device_1_1HipnucImuCan" ],
         [ "HiWonderServo", "classrm_1_1device_1_1HiWonderServo.html", "classrm_1_1device_1_1HiWonderServo" ],
         [ "Ht04Motor", "classrm_1_1device_1_1Ht04Motor.html", "classrm_1_1device_1_1Ht04Motor" ],
+        [ "JyMe02Can", "classrm_1_1device_1_1JyMe02Can.html", "classrm_1_1device_1_1JyMe02Can" ],
         [ "LkMotor", "classrm_1_1device_1_1LkMotor.html", "classrm_1_1device_1_1LkMotor" ],
-        [ "UnitreeMotor", "classrm_1_1device_1_1UnitreeMotor.html", "classrm_1_1device_1_1UnitreeMotor" ],
-        [ "ZdtStepper", "classrm_1_1device_1_1ZdtStepper.html", "classrm_1_1device_1_1ZdtStepper" ],
-        [ "CanDevice", "classrm_1_1device_1_1CanDevice.html", "classrm_1_1device_1_1CanDevice" ],
-        [ "Device", "classrm_1_1device_1_1Device.html", "classrm_1_1device_1_1Device" ],
-        [ "VirtualDevice", "classrm_1_1device_1_1VirtualDevice.html", "classrm_1_1device_1_1VirtualDevice" ],
-        [ "DeviceManager", "classrm_1_1device_1_1DeviceManager.html", "classrm_1_1device_1_1DeviceManager" ],
+        [ "RefereeFrameMaxLen", "structrm_1_1device_1_1RefereeFrameMaxLen.html", null ],
         [ "RefereeCmdId", "structrm_1_1device_1_1RefereeCmdId.html", null ],
         [ "RefereeProtocol", "structrm_1_1device_1_1RefereeProtocol.html", null ],
         [ "RefereeProtocolMemoryMap", "structrm_1_1device_1_1RefereeProtocolMemoryMap.html", null ],
         [ "RefereeCmdId&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
+        [ "RefereeFrameMaxLen&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
         [ "RefereeProtocol&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV110_01_4.html", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV110_01_4" ],
         [ "RefereeProtocolMemoryMap&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
         [ "RefereeCmdId&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
+        [ "RefereeFrameMaxLen&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
         [ "RefereeProtocol&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV120_01_4.html", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV120_01_4" ],
         [ "RefereeProtocolMemoryMap&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
+        [ "RefereeCmdId&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
+        [ "RefereeInteractionSubCmdId2027", "structrm_1_1device_1_1RefereeInteractionSubCmdId2027.html", null ],
+        [ "RefereeFrameMaxLen&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
+        [ "RefereeProtocol&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kRm2027V100_01_4.html", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kRm2027V100_01_4" ],
+        [ "RefereeProtocolMemoryMap&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
         [ "RefereeCmdId&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kV164_01_4.html", null ],
+        [ "RefereeFrameMaxLen&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kV164_01_4.html", null ],
         [ "RefereeProtocol&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kV164_01_4.html", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kV164_01_4" ],
         [ "RefereeProtocolMemoryMap&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kV164_01_4.html", null ],
         [ "RefereeCmdId&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kV170_01_4.html", null ],
+        [ "RefereeFrameMaxLen&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kV170_01_4.html", null ],
         [ "RefereeProtocol&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kV170_01_4.html", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kV170_01_4" ],
         [ "RefereeProtocolMemoryMap&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kV170_01_4.html", null ],
         [ "Referee", "classrm_1_1device_1_1Referee.html", "classrm_1_1device_1_1Referee" ],
-        [ "DR16", "classrm_1_1device_1_1DR16.html", "classrm_1_1device_1_1DR16" ],
         [ "Sbus", "classrm_1_1device_1_1Sbus.html", "classrm_1_1device_1_1Sbus" ],
-        [ "VT03", "classrm_1_1device_1_1VT03.html", "classrm_1_1device_1_1VT03" ],
-        [ "BMI088", "classrm_1_1device_1_1BMI088.html", "classrm_1_1device_1_1BMI088" ],
-        [ "HipnucImu", "classrm_1_1device_1_1HipnucImu.html", "classrm_1_1device_1_1HipnucImu" ],
-        [ "HipnucImuCan", "classrm_1_1device_1_1HipnucImuCan.html", "classrm_1_1device_1_1HipnucImuCan" ],
-        [ "IST8310", "classrm_1_1device_1_1IST8310.html", "classrm_1_1device_1_1IST8310" ],
-        [ "JyMe02Can", "classrm_1_1device_1_1JyMe02Can.html", "classrm_1_1device_1_1JyMe02Can" ],
         [ "STP23L", "classrm_1_1device_1_1STP23L.html", "classrm_1_1device_1_1STP23L" ],
+        [ "SuperCap", "classrm_1_1device_1_1SuperCap.html", "classrm_1_1device_1_1SuperCap" ],
+        [ "UnitreeMotor", "classrm_1_1device_1_1UnitreeMotor.html", "classrm_1_1device_1_1UnitreeMotor" ],
+        [ "VT03", "classrm_1_1device_1_1VT03.html", "classrm_1_1device_1_1VT03" ],
+        [ "ZdtStepper", "classrm_1_1device_1_1ZdtStepper.html", "classrm_1_1device_1_1ZdtStepper" ],
         [ "Znsv6T1", "classrm_1_1device_1_1Znsv6T1.html", "classrm_1_1device_1_1Znsv6T1" ],
-        [ "GkSupercap", "classrm_1_1device_1_1GkSupercap.html", "classrm_1_1device_1_1GkSupercap" ],
-        [ "SuperCap", "classrm_1_1device_1_1SuperCap.html", "classrm_1_1device_1_1SuperCap" ]
+        [ "BMI088", "classrm_1_1device_1_1BMI088.html", "classrm_1_1device_1_1BMI088" ],
+        [ "IST8310", "classrm_1_1device_1_1IST8310.html", "classrm_1_1device_1_1IST8310" ],
+        [ "WS2812Led", "classrm_1_1device_1_1WS2812Led.html", "classrm_1_1device_1_1WS2812Led" ]
       ] ],
       [ "hal", "namespacerm_1_1hal.html", [
         [ "linux_", "namespacerm_1_1hal_1_1linux__.html", [
@@ -64,10 +72,7 @@ var annotated_dup =
           ] ],
           [ "BxCan", "classrm_1_1hal_1_1stm32_1_1BxCan.html", "classrm_1_1hal_1_1stm32_1_1BxCan" ],
           [ "Pin", "classrm_1_1hal_1_1stm32_1_1Pin.html", "classrm_1_1hal_1_1stm32_1_1Pin" ],
-          [ "I2cDevice", "classrm_1_1hal_1_1stm32_1_1I2cDevice.html", "classrm_1_1hal_1_1stm32_1_1I2cDevice" ],
           [ "Mcp2515", "classrm_1_1hal_1_1stm32_1_1Mcp2515.html", "classrm_1_1hal_1_1stm32_1_1Mcp2515" ],
-          [ "Spi", "classrm_1_1hal_1_1stm32_1_1Spi.html", "classrm_1_1hal_1_1stm32_1_1Spi" ],
-          [ "SpiDevice", "classrm_1_1hal_1_1stm32_1_1SpiDevice.html", "classrm_1_1hal_1_1stm32_1_1SpiDevice" ],
           [ "Timer", "classrm_1_1hal_1_1stm32_1_1Timer.html", "classrm_1_1hal_1_1stm32_1_1Timer" ],
           [ "UartBase", "classrm_1_1hal_1_1stm32_1_1UartBase.html", "classrm_1_1hal_1_1stm32_1_1UartBase" ],
           [ "Uart", "classrm_1_1hal_1_1stm32_1_1Uart.html", "classrm_1_1hal_1_1stm32_1_1Uart" ]
@@ -86,7 +91,6 @@ var annotated_dup =
         [ "SerialInterface", "classrm_1_1hal_1_1SerialInterface.html", null ],
         [ "AsyncTxSyncRxSerialInterface", "classrm_1_1hal_1_1AsyncTxSyncRxSerialInterface.html", null ],
         [ "AsyncSerialInterface", "classrm_1_1hal_1_1AsyncSerialInterface.html", null ],
-        [ "SpiInterface", "classrm_1_1hal_1_1SpiInterface.html", "classrm_1_1hal_1_1SpiInterface" ],
         [ "PollingTimer", "classrm_1_1hal_1_1PollingTimer.html", "classrm_1_1hal_1_1PollingTimer" ],
         [ "TimerInterface", "classrm_1_1hal_1_1TimerInterface.html", "classrm_1_1hal_1_1TimerInterface" ]
       ] ],
@@ -103,29 +107,22 @@ var annotated_dup =
           [ "You", "classrm_1_1modules_1_1buzzer__melody_1_1You.html", "classrm_1_1modules_1_1buzzer__melody_1_1You" ],
           [ "Tone", "classrm_1_1modules_1_1buzzer__melody_1_1Tone.html", "classrm_1_1modules_1_1buzzer__melody_1_1Tone" ]
         ] ],
+        [ "detail", "namespacerm_1_1modules_1_1detail.html", [
+          [ "tuple_element_index", "structrm_1_1modules_1_1detail_1_1tuple__element__index.html", null ],
+          [ "tuple_element_index&lt; T, std::tuple&lt; T, Ts... &gt; &gt;", "structrm_1_1modules_1_1detail_1_1tuple__element__index_3_01T_00_01std_1_1tuple_3_01T_00_01Ts_8_8_8_01_4_01_4.html", null ],
+          [ "tuple_element_index&lt; T, std::tuple&lt; U, Ts... &gt; &gt;", "structrm_1_1modules_1_1detail_1_1tuple__element__index_3_01T_00_01std_1_1tuple_3_01U_00_01Ts_8_8_8_01_4_01_4.html", null ]
+        ] ],
         [ "led_pattern", "namespacerm_1_1modules_1_1led__pattern.html", [
           [ "Off", "classrm_1_1modules_1_1led__pattern_1_1Off.html", "classrm_1_1modules_1_1led__pattern_1_1Off" ],
           [ "GreenBreath", "classrm_1_1modules_1_1led__pattern_1_1GreenBreath.html", "classrm_1_1modules_1_1led__pattern_1_1GreenBreath" ],
           [ "RedFlash", "classrm_1_1modules_1_1led__pattern_1_1RedFlash.html", "classrm_1_1modules_1_1led__pattern_1_1RedFlash" ],
           [ "RgbFlow", "classrm_1_1modules_1_1led__pattern_1_1RgbFlow.html", "classrm_1_1modules_1_1led__pattern_1_1RgbFlow" ]
         ] ],
-        [ "detail", "namespacerm_1_1modules_1_1detail.html", [
-          [ "tuple_element_index", "structrm_1_1modules_1_1detail_1_1tuple__element__index.html", null ],
-          [ "tuple_element_index&lt; T, std::tuple&lt; T, Ts... &gt; &gt;", "structrm_1_1modules_1_1detail_1_1tuple__element__index_3_01T_00_01std_1_1tuple_3_01T_00_01Ts_8_8_8_01_4_01_4.html", null ],
-          [ "tuple_element_index&lt; T, std::tuple&lt; U, Ts... &gt; &gt;", "structrm_1_1modules_1_1detail_1_1tuple__element__index_3_01T_00_01std_1_1tuple_3_01U_00_01Ts_8_8_8_01_4_01_4.html", null ]
-        ] ],
         [ "ImuData6Dof", "structrm_1_1modules_1_1ImuData6Dof.html", "structrm_1_1modules_1_1ImuData6Dof" ],
         [ "ImuData9Dof", "structrm_1_1modules_1_1ImuData9Dof.html", "structrm_1_1modules_1_1ImuData9Dof" ],
-        [ "EulerAngle", "structrm_1_1modules_1_1EulerAngle.html", "structrm_1_1modules_1_1EulerAngle" ],
-        [ "Quaternion", "structrm_1_1modules_1_1Quaternion.html", "structrm_1_1modules_1_1Quaternion" ],
         [ "AhrsInterface", "classrm_1_1modules_1_1AhrsInterface.html", "classrm_1_1modules_1_1AhrsInterface" ],
-        [ "State", "classrm_1_1modules_1_1State.html", "classrm_1_1modules_1_1State" ],
-        [ "Control", "classrm_1_1modules_1_1Control.html", null ],
-        [ "SystemModel", "classrm_1_1modules_1_1SystemModel.html", "classrm_1_1modules_1_1SystemModel" ],
-        [ "accelMeasurement", "classrm_1_1modules_1_1accelMeasurement.html", "classrm_1_1modules_1_1accelMeasurement" ],
-        [ "accelMeasurementModel", "classrm_1_1modules_1_1accelMeasurementModel.html", "classrm_1_1modules_1_1accelMeasurementModel" ],
-        [ "EkfAhrs", "classrm_1_1modules_1_1EkfAhrs.html", "classrm_1_1modules_1_1EkfAhrs" ],
         [ "MahonyAhrs", "classrm_1_1modules_1_1MahonyAhrs.html", "classrm_1_1modules_1_1MahonyAhrs" ],
+        [ "QuaternionEkfAhrs", "classrm_1_1modules_1_1QuaternionEkfAhrs.html", "classrm_1_1modules_1_1QuaternionEkfAhrs" ],
         [ "Angle", "classrm_1_1modules_1_1Angle.html", "classrm_1_1modules_1_1Angle" ],
         [ "BuzzerNote", "structrm_1_1modules_1_1BuzzerNote.html", "structrm_1_1modules_1_1BuzzerNote" ],
         [ "NoteFreq", "structrm_1_1modules_1_1NoteFreq.html", null ],
@@ -138,6 +135,11 @@ var annotated_dup =
         [ "SteeringChassis", "classrm_1_1modules_1_1SteeringChassis.html", "classrm_1_1modules_1_1SteeringChassis" ],
         [ "TriSteeringChassis", "classrm_1_1modules_1_1TriSteeringChassis.html", "classrm_1_1modules_1_1TriSteeringChassis" ],
         [ "QuadOmniChassis", "classrm_1_1modules_1_1QuadOmniChassis.html", "classrm_1_1modules_1_1QuadOmniChassis" ],
+        [ "Cli", "classrm_1_1modules_1_1Cli.html", "classrm_1_1modules_1_1Cli" ],
+        [ "CliProgramInterface", "classrm_1_1modules_1_1CliProgramInterface.html", "classrm_1_1modules_1_1CliProgramInterface" ],
+        [ "CanSnifferCliProgram", "classrm_1_1modules_1_1CanSnifferCliProgram.html", "classrm_1_1modules_1_1CanSnifferCliProgram" ],
+        [ "CanSendCliProgram", "classrm_1_1modules_1_1CanSendCliProgram.html", "classrm_1_1modules_1_1CanSendCliProgram" ],
+        [ "DeviceCliProgram", "classrm_1_1modules_1_1DeviceCliProgram.html", "classrm_1_1modules_1_1DeviceCliProgram" ],
         [ "EncoderCounter", "classrm_1_1modules_1_1EncoderCounter.html", "classrm_1_1modules_1_1EncoderCounter" ],
         [ "KeyEvent", "structrm_1_1modules_1_1KeyEvent.html", "structrm_1_1modules_1_1KeyEvent" ],
         [ "KeyboardHandler", "classrm_1_1modules_1_1KeyboardHandler.html", "classrm_1_1modules_1_1KeyboardHandler" ],
@@ -156,8 +158,11 @@ var annotated_dup =
         [ "TrajectoryLimiter", "classrm_1_1modules_1_1TrajectoryLimiter.html", "classrm_1_1modules_1_1TrajectoryLimiter" ],
         [ "VofaPlotter", "classrm_1_1modules_1_1VofaPlotter.html", "classrm_1_1modules_1_1VofaPlotter" ]
       ] ],
+      [ "detail", "namespacerm_1_1detail.html", [
+        [ "NonCopyable", "classrm_1_1detail_1_1NonCopyable.html", "classrm_1_1detail_1_1NonCopyable" ]
+      ] ],
       [ "basic_runtime_error", "classrm_1_1basic__runtime__error.html", "classrm_1_1basic__runtime__error" ],
-      [ "ThreadPool", "classrm_1_1ThreadPool.html", "classrm_1_1ThreadPool" ],
-      [ "hal_error", "classrm_1_1hal__error.html", "classrm_1_1hal__error" ]
+      [ "hal_error", "classrm_1_1hal__error.html", "classrm_1_1hal__error" ],
+      [ "ThreadPool", "classrm_1_1ThreadPool.html", "classrm_1_1ThreadPool" ]
     ] ]
 ];

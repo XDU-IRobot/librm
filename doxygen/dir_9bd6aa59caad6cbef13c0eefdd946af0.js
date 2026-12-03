@@ -1,6 +1,7 @@
 var dir_9bd6aa59caad6cbef13c0eefdd946af0 =
 [
     [ "ahrs", "dir_15311b616e9958c3958366363e9fbff5.html", "dir_15311b616e9958c3958366363e9fbff5" ],
+    [ "cli", "dir_4c0881a3418b886db4a6fb5e97487eac.html", "dir_4c0881a3418b886db4a6fb5e97487eac" ],
     [ "rpc", "dir_a52d8477b6e5aa6652c637e1032e16fc.html", "dir_a52d8477b6e5aa6652c637e1032e16fc" ],
     [ "angle.hpp", "angle_8hpp.html", "angle_8hpp" ],
     [ "buzzer_controller.hpp", "buzzer__controller_8hpp.html", "buzzer__controller_8hpp" ],

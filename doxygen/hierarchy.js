@@ -1,8 +1,8 @@
 var hierarchy =
 [
     [ "rm::modules::AhrsInterface", "classrm_1_1modules_1_1AhrsInterface.html", [
-      [ "rm::modules::EkfAhrs", "classrm_1_1modules_1_1EkfAhrs.html", null ],
-      [ "rm::modules::MahonyAhrs", "classrm_1_1modules_1_1MahonyAhrs.html", null ]
+      [ "rm::modules::MahonyAhrs", "classrm_1_1modules_1_1MahonyAhrs.html", null ],
+      [ "rm::modules::QuaternionEkfAhrs", "classrm_1_1modules_1_1QuaternionEkfAhrs.html", null ]
     ] ],
     [ "rm::modules::Angle", "classrm_1_1modules_1_1Angle.html", null ],
     [ "rm::hal::AsyncReadable", "classrm_1_1hal_1_1AsyncReadable.html", [
@@ -53,6 +53,12 @@ var hierarchy =
       [ "rm::modules::CanSniffer< MaxIds, WindowSize, MaxPendingFrames >", "classrm_1_1modules_1_1CanSniffer.html", null ]
     ] ],
     [ "rm::modules::CanIdStats", "structrm_1_1modules_1_1CanIdStats.html", null ],
+    [ "rm::modules::Cli&lt; CliBufferSize, TxBufferSize &gt;", "classrm_1_1modules_1_1Cli.html", null ],
+    [ "rm::modules::CliProgramInterface", "classrm_1_1modules_1_1CliProgramInterface.html", [
+      [ "rm::modules::CanSendCliProgram", "classrm_1_1modules_1_1CanSendCliProgram.html", null ],
+      [ "rm::modules::CanSnifferCliProgram< Sniffer >", "classrm_1_1modules_1_1CanSnifferCliProgram.html", null ],
+      [ "rm::modules::DeviceCliProgram< Manager >", "classrm_1_1modules_1_1DeviceCliProgram.html", null ]
+    ] ],
     [ "rm::device::UnitreeMotor::ComData32", "unionrm_1_1device_1_1UnitreeMotor_1_1ComData32.html", null ],
     [ "rm::device::UnitreeMotor::ComDataReceive", "structrm_1_1device_1_1UnitreeMotor_1_1ComDataReceive.html", null ],
     [ "rm::device::UnitreeMotor::ComDataSend", "structrm_1_1device_1_1UnitreeMotor_1_1ComDataSend.html", null ],
@@ -76,6 +82,7 @@ var hierarchy =
       [ "rm::device::ZdtStepper", "classrm_1_1device_1_1ZdtStepper.html", null ],
       [ "rm::device::Znsv6T1", "classrm_1_1device_1_1Znsv6T1.html", null ]
     ] ],
+    [ "rm::device::DeviceManager&lt; MaxDevices, UseStdFunctionCallback, MaxSummaryStringLength &gt;::DeviceEntry", "structrm_1_1device_1_1DeviceManager_1_1DeviceEntry.html", null ],
     [ "rm::device::DeviceManager&lt; MaxDevices, UseStdFunctionCallback, MaxSummaryStringLength &gt;", "classrm_1_1device_1_1DeviceManager.html", null ],
     [ "rm::device::DjiMotorBase", "classrm_1_1device_1_1DjiMotorBase.html", [
       [ "rm::device::DjiMotor< DjiMotorType::kGM6020 >", "classrm_1_1device_1_1DjiMotor.html", null ],
@@ -89,7 +96,6 @@ var hierarchy =
     [ "rm::device::DmMotorSettings&lt; DmMotorControlMode::kSpeed &gt;", "structrm_1_1device_1_1DmMotorSettings_3_01DmMotorControlMode_1_1kSpeed_01_4.html", null ],
     [ "rm::device::DmMotorSettings&lt; DmMotorControlMode::kSpeedPosition &gt;", "structrm_1_1device_1_1DmMotorSettings_3_01DmMotorControlMode_1_1kSpeedPosition_01_4.html", null ],
     [ "rm::modules::EncoderCounter", "classrm_1_1modules_1_1EncoderCounter.html", null ],
-    [ "rm::modules::EulerAngle", "structrm_1_1modules_1_1EulerAngle.html", null ],
     [ "std::exception", null, [
       [ "rm::basic_runtime_error< Capacity >", "classrm_1_1basic__runtime__error.html", null ],
       [ "rm::hal_error", "classrm_1_1hal__error.html", null ]
@@ -97,19 +103,11 @@ var hierarchy =
     [ "rm::device::HiWonderServo::Feedback", "structrm_1_1device_1_1HiWonderServo_1_1Feedback.html", null ],
     [ "rm::device::UnitreeMotor::FeedbackParam", "structrm_1_1device_1_1UnitreeMotor_1_1FeedbackParam.html", null ],
     [ "rm::modules::PID::FuzzyInfer", "classrm_1_1modules_1_1PID_1_1FuzzyInfer.html", null ],
-    [ "rm::hal::stm32::I2cDevice", "classrm_1_1hal_1_1stm32_1_1I2cDevice.html", [
-      [ "rm::device::IST8310", "classrm_1_1device_1_1IST8310.html", null ]
-    ] ],
     [ "rm::modules::ImuData6Dof", "structrm_1_1modules_1_1ImuData6Dof.html", null ],
     [ "rm::modules::ImuData9Dof", "structrm_1_1modules_1_1ImuData9Dof.html", null ],
+    [ "rm::device::IST8310", "classrm_1_1device_1_1IST8310.html", null ],
     [ "rm::modules::KeyboardHandler&lt; MaxBindings, MaxConcurrentKeys, UseStdFunction &gt;", "classrm_1_1modules_1_1KeyboardHandler.html", null ],
     [ "rm::modules::KeyEvent", "structrm_1_1modules_1_1KeyEvent.html", null ],
-    [ "Kalman::LinearizedMeasurementModel", null, [
-      [ "rm::modules::accelMeasurementModel< CovarianceBase >", "classrm_1_1modules_1_1accelMeasurementModel.html", null ]
-    ] ],
-    [ "Kalman::LinearizedSystemModel", null, [
-      [ "rm::modules::SystemModel< CovarianceBase >", "classrm_1_1modules_1_1SystemModel.html", null ]
-    ] ],
     [ "rm::modules::MecanumChassis", "classrm_1_1modules_1_1MecanumChassis.html", null ],
     [ "rm::modules::MotorCalibrator", "classrm_1_1modules_1_1MotorCalibrator.html", null ],
     [ "rm::modules::MotorCalibrator::MotorConfig", "structrm_1_1modules_1_1MotorCalibrator_1_1MotorConfig.html", null ],
@@ -140,22 +138,31 @@ var hierarchy =
     [ "rm::modules::PollingTimer", "classrm_1_1modules_1_1PollingTimer.html", null ],
     [ "rm::modules::MotorPowerModel::PowerInfo", "structrm_1_1modules_1_1MotorPowerModel_1_1PowerInfo.html", null ],
     [ "rm::modules::QuadOmniChassis", "classrm_1_1modules_1_1QuadOmniChassis.html", null ],
-    [ "rm::modules::Quaternion", "structrm_1_1modules_1_1Quaternion.html", null ],
     [ "rm::modules::ThrottledPrioQueue&lt; T, MaxQueueSize, Policy &gt;::QueueItem", "structrm_1_1modules_1_1ThrottledPrioQueue_1_1QueueItem.html", null ],
     [ "rm::device::UnitreeMotor::ReceiveData", "structrm_1_1device_1_1UnitreeMotor_1_1ReceiveData.html", null ],
     [ "rm::device::RefereeCmdId&lt; revision &gt;", "structrm_1_1device_1_1RefereeCmdId.html", null ],
     [ "rm::device::RefereeCmdId&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
     [ "rm::device::RefereeCmdId&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
+    [ "rm::device::RefereeCmdId&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
     [ "rm::device::RefereeCmdId&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kV164_01_4.html", null ],
     [ "rm::device::RefereeCmdId&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeCmdId_3_01RefereeRevision_1_1kV170_01_4.html", null ],
+    [ "rm::device::RefereeFrameMaxLen&lt; revision &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen.html", null ],
+    [ "rm::device::RefereeFrameMaxLen&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
+    [ "rm::device::RefereeFrameMaxLen&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
+    [ "rm::device::RefereeFrameMaxLen&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
+    [ "rm::device::RefereeFrameMaxLen&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kV164_01_4.html", null ],
+    [ "rm::device::RefereeFrameMaxLen&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeFrameMaxLen_3_01RefereeRevision_1_1kV170_01_4.html", null ],
+    [ "rm::device::RefereeInteractionSubCmdId2027", "structrm_1_1device_1_1RefereeInteractionSubCmdId2027.html", null ],
     [ "rm::device::RefereeProtocol&lt; revision &gt;", "structrm_1_1device_1_1RefereeProtocol.html", null ],
     [ "rm::device::RefereeProtocol&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
     [ "rm::device::RefereeProtocol&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
+    [ "rm::device::RefereeProtocol&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
     [ "rm::device::RefereeProtocol&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kV164_01_4.html", null ],
     [ "rm::device::RefereeProtocol&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kV170_01_4.html", null ],
     [ "rm::device::RefereeProtocolMemoryMap&lt; revision &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap.html", null ],
     [ "rm::device::RefereeProtocolMemoryMap&lt; RefereeRevision::kNewV110 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kNewV110_01_4.html", null ],
     [ "rm::device::RefereeProtocolMemoryMap&lt; RefereeRevision::kNewV120 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kNewV120_01_4.html", null ],
+    [ "rm::device::RefereeProtocolMemoryMap&lt; RefereeRevision::kRm2027V100 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kRm2027V100_01_4.html", null ],
     [ "rm::device::RefereeProtocolMemoryMap&lt; RefereeRevision::kV164 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kV164_01_4.html", null ],
     [ "rm::device::RefereeProtocolMemoryMap&lt; RefereeRevision::kV170 &gt;", "structrm_1_1device_1_1RefereeProtocolMemoryMap_3_01RefereeRevision_1_1kV170_01_4.html", null ],
     [ "rm::device::RefereeProtocol&lt; RefereeRevision::kNewV110 &gt;::RemoteControl", "structrm_1_1device_1_1RefereeProtocol_3_01RefereeRevision_1_1kNewV110_01_4_1_1RemoteControl.html", null ],
@@ -194,10 +201,6 @@ var hierarchy =
     ] ],
     [ "rm::device::Ht04Motor::Settings", "structrm_1_1device_1_1Ht04Motor_1_1Settings.html", null ],
     [ "rm::modules::SparseValueWatcher&lt; T, UseStdFunction &gt;", "classrm_1_1modules_1_1SparseValueWatcher.html", null ],
-    [ "rm::hal::stm32::SpiDevice", "classrm_1_1hal_1_1stm32_1_1SpiDevice.html", null ],
-    [ "rm::hal::SpiInterface", "classrm_1_1hal_1_1SpiInterface.html", [
-      [ "rm::hal::stm32::Spi", "classrm_1_1hal_1_1stm32_1_1Spi.html", null ]
-    ] ],
     [ "rm::modules::SteeringChassis", "classrm_1_1modules_1_1SteeringChassis.html", null ],
     [ "rm::hal::SyncReadable", "classrm_1_1hal_1_1SyncReadable.html", [
       [ "rm::hal::AsyncTxSyncRxSerialInterface", "classrm_1_1hal_1_1AsyncTxSyncRxSerialInterface.html", null ],
@@ -229,10 +232,6 @@ var hierarchy =
       [ "rm::hal::stm32::Uart< RxBufSize >", "classrm_1_1hal_1_1stm32_1_1Uart.html", null ]
     ] ],
     [ "rm::hal::stm32::detail::UartEntry", "structrm_1_1hal_1_1stm32_1_1detail_1_1UartEntry.html", null ],
-    [ "Kalman::Vector", null, [
-      [ "rm::modules::Control", "classrm_1_1modules_1_1Control.html", null ],
-      [ "rm::modules::State", "classrm_1_1modules_1_1State.html", null ],
-      [ "rm::modules::accelMeasurement", "classrm_1_1modules_1_1accelMeasurement.html", null ]
-    ] ],
-    [ "rm::modules::VofaPlotter", "classrm_1_1modules_1_1VofaPlotter.html", null ]
+    [ "rm::modules::VofaPlotter", "classrm_1_1modules_1_1VofaPlotter.html", null ],
+    [ "rm::device::WS2812Led", "classrm_1_1device_1_1WS2812Led.html", null ]
 ];

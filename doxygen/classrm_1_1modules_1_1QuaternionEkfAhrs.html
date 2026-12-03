@@ -1,0 +1,421 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>librm: rm::modules::QuaternionEkfAhrs类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">librm
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classrm_1_1modules_1_1QuaternionEkfAhrs.html','','classrm_1_1modules_1_1QuaternionEkfAhrs-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">rm::modules::QuaternionEkfAhrs类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>基于扩展卡尔曼滤波的四元数姿态解算  
+ <a href="#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="quaternion__ekf_8hpp_source.html">quaternion_ekf.hpp</a>&gt;</code></p>
+<div class="dynheader">
+类 rm::modules::QuaternionEkfAhrs 继承关系图:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classrm_1_1modules_1_1QuaternionEkfAhrs.png" usemap="#rm_3A_3Amodules_3A_3AQuaternionEkfAhrs_map" alt=""/>
+  <map id="rm_3A_3Amodules_3A_3AQuaternionEkfAhrs_map" name="rm_3A_3Amodules_3A_3AQuaternionEkfAhrs_map">
+<area href="classrm_1_1modules_1_1AhrsInterface.html" alt="rm::modules::AhrsInterface" shape="rect" coords="0,0,192,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae4352f762d7fffdb0827cd827a6a5026" id="r_ae4352f762d7fffdb0827cd827a6a5026"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4352f762d7fffdb0827cd827a6a5026">QuaternionEkfAhrs</a> (<a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a> sample_freq=1000.0f, const Eigen::Quaternionf &amp;initial=Eigen::Quaternionf::Identity(), <a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a> attitude_noise=1e-5f, <a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a> bias_noise=1e-6f, <a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a> measurement_noise=1e-3f, <a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a> fading=1.0f, <a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a> accel_lpf=0.001f)</td></tr>
+<tr class="memitem:a081cd46b62a20aa44bd272f94e09126d" id="r_a081cd46b62a20aa44bd272f94e09126d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a081cd46b62a20aa44bd272f94e09126d">~QuaternionEkfAhrs</a> () override=default</td></tr>
+<tr class="memitem:abd7e5baa49c2c49cc3c0dd0ccf25ba1b" id="r_abd7e5baa49c2c49cc3c0dd0ccf25ba1b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd7e5baa49c2c49cc3c0dd0ccf25ba1b">QuaternionEkfAhrs</a> (const QuaternionEkfAhrs &amp;)=delete</td></tr>
+<tr class="memitem:adc7d1e4c9d013ad5c256c620563710db" id="r_adc7d1e4c9d013ad5c256c620563710db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ae4352f762d7fffdb0827cd827a6a5026">QuaternionEkfAhrs</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc7d1e4c9d013ad5c256c620563710db">operator=</a> (const <a class="el" href="#ae4352f762d7fffdb0827cd827a6a5026">QuaternionEkfAhrs</a> &amp;)=delete</td></tr>
+<tr class="memitem:af7be23f8448c1bf853b7c0468e82dfbc" id="r_af7be23f8448c1bf853b7c0468e82dfbc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7be23f8448c1bf853b7c0468e82dfbc">Update</a> (const <a class="el" href="structrm_1_1modules_1_1ImuData6Dof.html">ImuData6Dof</a> &amp;data) override</td></tr>
+<tr class="memdesc:af7be23f8448c1bf853b7c0468e82dfbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新AHRS数据  <br /></td></tr>
+<tr class="memitem:aa66058c5b179e5784a80098ba4d2be36" id="r_aa66058c5b179e5784a80098ba4d2be36"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa66058c5b179e5784a80098ba4d2be36">Update</a> (const <a class="el" href="structrm_1_1modules_1_1ImuData9Dof.html">ImuData9Dof</a> &amp;data) override</td></tr>
+<tr class="memdesc:aa66058c5b179e5784a80098ba4d2be36"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新AHRS数据  <br /></td></tr>
+<tr class="memitem:a2bad12a9cf1bf0609a5c5c59bbd71ab9" id="r_a2bad12a9cf1bf0609a5c5c59bbd71ab9"><td class="memItemLeft" align="right" valign="top">const Eigen::Vector3f &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2bad12a9cf1bf0609a5c5c59bbd71ab9">euler_angle</a> () const override</td></tr>
+<tr class="memitem:acd3b978cfb9327f1d630a391d30deef3" id="r_acd3b978cfb9327f1d630a391d30deef3"><td class="memItemLeft" align="right" valign="top">const Eigen::Quaternionf &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd3b978cfb9327f1d630a391d30deef3">quaternion</a> () const override</td></tr>
+<tr class="inherit_header pub_methods_classrm_1_1modules_1_1AhrsInterface"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classrm_1_1modules_1_1AhrsInterface')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public 成员函数 继承自 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html">rm::modules::AhrsInterface</a></td></tr>
+<tr class="memitem:ac8055dff10297d17efb8518162290bfa inherit pub_methods_classrm_1_1modules_1_1AhrsInterface" id="r_ac8055dff10297d17efb8518162290bfa"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#ac8055dff10297d17efb8518162290bfa">~AhrsInterface</a> ()=default</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><p>基于扩展卡尔曼滤波的四元数姿态解算 </p>
+<dl class="section note"><dt>注解</dt><dd>credit: 算法来自 <a href="https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example">https://github.com/WangHongxi2001/RoboMaster-C-Board-INS-Example</a></dd></dl>
+<p>状态量 x = [q0, q1, q2, q3, bgx, bgy]，量测量为归一化加速度。 绕z轴的陀螺零偏不可观测，恒当作0处理。 </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="ae4352f762d7fffdb0827cd827a6a5026" name="ae4352f762d7fffdb0827cd827a6a5026"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4352f762d7fffdb0827cd827a6a5026">&#9670;&#160;</a></span>QuaternionEkfAhrs() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">rm::modules::QuaternionEkfAhrs::QuaternionEkfAhrs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a></td>          <td class="paramname"><span class="paramname"><em>sample_freq</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1000.0f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Eigen::Quaternionf &amp;</td>          <td class="paramname"><span class="paramname"><em>initial</em></span><span class="paramdefsep"> = </span><span class="paramdefval">Eigen::Quaternionf::Identity()</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a></td>          <td class="paramname"><span class="paramname"><em>attitude_noise</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1e-5f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a></td>          <td class="paramname"><span class="paramname"><em>bias_noise</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1e-6f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a></td>          <td class="paramname"><span class="paramname"><em>measurement_noise</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1e-3f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a></td>          <td class="paramname"><span class="paramname"><em>fading</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.0f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacerm.html#abe438454936420638776f339c29718b1">f32</a></td>          <td class="paramname"><span class="paramname"><em>accel_lpf</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.001f</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_freq</td><td>采样频率(Hz) </td></tr>
+    <tr><td class="paramname">initial</td><td>初始姿态四元数 </td></tr>
+    <tr><td class="paramname">attitude_noise</td><td>四元数的过程噪声 </td></tr>
+    <tr><td class="paramname">bias_noise</td><td>陀螺零偏的过程噪声 </td></tr>
+    <tr><td class="paramname">measurement_noise</td><td>加速度的量测噪声方差，单位为g的平方。 取值决定了新息门限的灵敏度：过大则无法区分平动加速度和噪声， 过小则静止时也会频繁拒绝量测。默认 1e-3 对应约 0.03g 的标准差。 </td></tr>
+    <tr><td class="paramname">fading</td><td>渐消因子，用于防止零偏协方差过度收敛 </td></tr>
+    <tr><td class="paramname">accel_lpf</td><td>加速度一阶低通的时间常数 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a081cd46b62a20aa44bd272f94e09126d" name="a081cd46b62a20aa44bd272f94e09126d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a081cd46b62a20aa44bd272f94e09126d">&#9670;&#160;</a></span>~QuaternionEkfAhrs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">rm::modules::QuaternionEkfAhrs::~QuaternionEkfAhrs </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abd7e5baa49c2c49cc3c0dd0ccf25ba1b" name="abd7e5baa49c2c49cc3c0dd0ccf25ba1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd7e5baa49c2c49cc3c0dd0ccf25ba1b">&#9670;&#160;</a></span>QuaternionEkfAhrs() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">rm::modules::QuaternionEkfAhrs::QuaternionEkfAhrs </td>
+          <td>(</td>
+          <td class="paramtype">const QuaternionEkfAhrs &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="a2bad12a9cf1bf0609a5c5c59bbd71ab9" name="a2bad12a9cf1bf0609a5c5c59bbd71ab9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bad12a9cf1bf0609a5c5c59bbd71ab9">&#9670;&#160;</a></span>euler_angle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const Eigen::Vector3f &amp; rm::modules::QuaternionEkfAhrs::euler_angle </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>姿态欧拉角，单位为弧度，顺序为 roll(X) pitch(Y) yaw(Z) </dd></dl>
+
+<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#a52ac1b1c3e7e79f9eb91683048bef501">rm::modules::AhrsInterface</a>.</p>
+
+</div>
+</div>
+<a id="adc7d1e4c9d013ad5c256c620563710db" name="adc7d1e4c9d013ad5c256c620563710db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc7d1e4c9d013ad5c256c620563710db">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4352f762d7fffdb0827cd827a6a5026">QuaternionEkfAhrs</a> &amp; rm::modules::QuaternionEkfAhrs::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ae4352f762d7fffdb0827cd827a6a5026">QuaternionEkfAhrs</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acd3b978cfb9327f1d630a391d30deef3" name="acd3b978cfb9327f1d630a391d30deef3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd3b978cfb9327f1d630a391d30deef3">&#9670;&#160;</a></span>quaternion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const Eigen::Quaternionf &amp; rm::modules::QuaternionEkfAhrs::quaternion </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>姿态四元数，机体到世界的旋转 </dd></dl>
+
+<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#a2d5a9c7e47719de5bd70a7dde61fbf22">rm::modules::AhrsInterface</a>.</p>
+
+</div>
+</div>
+<a id="af7be23f8448c1bf853b7c0468e82dfbc" name="af7be23f8448c1bf853b7c0468e82dfbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7be23f8448c1bf853b7c0468e82dfbc">&#9670;&#160;</a></span>Update() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rm::modules::QuaternionEkfAhrs::Update </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structrm_1_1modules_1_1ImuData6Dof.html">ImuData6Dof</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>更新AHRS数据 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>6轴IMU数据 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#aa514d9e58c167e542a1c4c5903666de1">rm::modules::AhrsInterface</a>.</p>
+
+</div>
+</div>
+<a id="aa66058c5b179e5784a80098ba4d2be36" name="aa66058c5b179e5784a80098ba4d2be36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa66058c5b179e5784a80098ba4d2be36">&#9670;&#160;</a></span>Update() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rm::modules::QuaternionEkfAhrs::Update </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structrm_1_1modules_1_1ImuData9Dof.html">ImuData9Dof</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>更新AHRS数据 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>9轴IMU+磁力计数据 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>实现了 <a class="el" href="classrm_1_1modules_1_1AhrsInterface.html#a020f6a89c8c0aeb80d9cce1292877db6">rm::modules::AhrsInterface</a>.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>src/librm/modules/ahrs/<a class="el" href="quaternion__ekf_8hpp_source.html">quaternion_ekf.hpp</a></li>
+<li>src/librm/modules/ahrs/<a class="el" href="quaternion__ekf_8cc.html">quaternion_ekf.cc</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacerm.html">rm</a></li><li class="navelem"><a href="namespacerm_1_1modules.html">modules</a></li><li class="navelem"><a href="classrm_1_1modules_1_1QuaternionEkfAhrs.html">QuaternionEkfAhrs</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
