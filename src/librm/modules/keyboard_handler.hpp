@@ -32,7 +32,7 @@
 #include <etl/delegate.h>
 #include <etl/vector.h>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 

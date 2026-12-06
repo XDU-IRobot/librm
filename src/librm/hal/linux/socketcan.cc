@@ -37,7 +37,7 @@
 #include <cstring>
 #include <thread>
 
-#include "librm/core/exception.hpp"
+#include "librm/exception.hpp"
 
 namespace rm::hal::linux_ {
 

@@ -30,7 +30,7 @@
 
 #include "mcp2515.hpp"
 
-#include "librm/device/can_device.hpp"
+#include "librm/device/portable/can_device.hpp"
 
 namespace rm::hal::stm32 {
 

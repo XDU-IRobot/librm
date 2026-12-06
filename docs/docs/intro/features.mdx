@@ -29,8 +29,6 @@ sidebar_position: 2
   - [x] 异步/同步接口
   - [x] STM32 HAL(阻塞/IT/DMA)
   - [x] Linux boost::asio::serial_port
-- [ ] SPI
-- [ ] I2C
 - Timer
   - [x] 轮询
   - [x] Linux timerfd
@@ -53,8 +51,8 @@ sidebar_position: 2
 
 #### 传感器
 
-- [x] BMI088 六轴 IMU
-- [x] IST8310 三轴磁力计
+- [x] BMI088 六轴 IMU（仅 STM32）
+- [x] IST8310 三轴磁力计（仅 STM32）
 - [x] Hipnuc IMU (串口 + CAN双协议)
 - [x] 维特智能 JY-ME02-CAN 角度编码器，CAN协议版本
 - [x] STP23L 激光测距模块
@@ -70,6 +68,7 @@ sidebar_position: 2
 
 - [x] 裁判系统 - 支持协议版本 v1.6.4 / v1.7.0 / 新v1.1.0 / 新v1.2.0，可切换
 - [x] 超级电容 - 2024 赛季超级电容 CAN 协议 + 港科开源超级电容 CAN 协议
+- [x] WS2812 RGB LED（基于 SPI，仅 STM32）
 
 #### 设备框架
 
@@ -132,6 +131,8 @@ sidebar_position: 2
 - [x] 通用序列播放器 - 基于时间的通用数据序列播放框架
 - [x] RGB LED 控制器 - 基于序列播放器的 RGB LED 灯效控制器
 - [x] 蜂鸣器音乐控制器 - 基于序列播放器的无源蜂鸣器音乐播放器
+- [x] CAN 总线嗅探器 - 统计 CAN 报文出现频率与周期抖动
+- [x] 命令行交互终端 (CLI) - 基于 embedded-cli 的异步串口终端封装，内置 `device` / `cansniffer` / `cansend` 命令
 - 通用工具函数
   - [x] Sign
   - [x] Deadline
@@ -165,6 +166,7 @@ sidebar_position: 2
 - [x] ETL (Embedded Template Library) - 无动态堆内存分配版本的STL
 - [x] Eigen3 - 线性代数库
 - [x] ArduPilot Filter - 滤波算法库
+- [x] embedded-cli - 轻量嵌入式命令行交互库
 - [x] eternal - 编译期常量存储
 - [x] hipnuc_sdk - hipnuc IMU SDK
 - [x] rpc_core - 轻量 RPC 框架

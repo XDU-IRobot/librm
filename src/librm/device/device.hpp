@@ -36,8 +36,8 @@
 #include <etl/delegate.h>
 #include <etl/string.h>
 
-#include "librm/core/exception.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/exception.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::device {
 
@@ -342,15 +342,20 @@ class DeviceManager {
    */
   bool all_device_ok() const { return all_device_ok_; }
 
- private:
   /**
    * @brief 设备条目，封装设备指针和其上一次的状态
    */
   struct DeviceEntry {
     Device *device{nullptr};                       ///< 设备指针
-    Device::Status prev_status{Device::kUnknown};  ///< 上一次的设备状态
+    Device::Status prev_status{Device::kUnknown};  ///< 上一次的设备状态，用于检测状态变化
   };
 
+  /**
+   * @return 按注册顺序排列的设备列表
+   */
+  const etl::vector<DeviceEntry, MaxDevices> &devices() const { return devices_; }
+
+ private:
   constexpr static usize kMaxCallbacks = 4;  ///< 最大回调函数数量，不够可以调大
 
   bool all_device_ok_{false};

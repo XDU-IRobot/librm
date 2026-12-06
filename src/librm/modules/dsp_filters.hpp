@@ -48,7 +48,7 @@
 #include <ap_filters/SlewLimiter.h>
 #include <ap_filters/Butter.h>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 

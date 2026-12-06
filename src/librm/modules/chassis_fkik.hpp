@@ -32,7 +32,7 @@
 #include <cmath>
 #include <initializer_list>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/modules/utils.hpp"
 
 namespace rm::modules {

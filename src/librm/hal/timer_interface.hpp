@@ -33,7 +33,7 @@
 
 #include <etl/delegate.h>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::hal {
 

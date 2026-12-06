@@ -66,3 +66,26 @@ __HAL_TIM_SET_COMPARE(&htim3, TIM_CHANNEL_3, b);
 :::info
 可以通过继承 `RgbLedPattern` 类实现自定义灯效，只需实现 `Update()` 和 `Reset()` 方法即可。
 :::
+
+## 配合 WS2812 使用（仅 STM32）
+
+如果板载 RGB 灯是单线串口的 WS2812（例如达妙 H7 开发板），可以直接用 `rm::device::WS2812Led` 接收 `RgbLedController` 输出的 RGB 分量。该驱动通过 SPI MOSI 模拟 WS2812 时序，仅在 STM32 平台可用。
+
+在 CubeMX 中配置对应 SPI 外设：
+
+- Mode 设为 `Transmit Only Master`，将 MOSI 引脚接到 WS2812 的 DIN（SCK 无需接线）
+- Data Size 设为 `8 Bits`，First Bit 设为 `MSB First`
+- 调整 SPI 时钟与分频，使波特率落在 `5.5 ~ 6.5 MBit/s`（推荐 `6.0 MBit/s`）
+- CPOL 设为 `Low`，CPHA 设为 `2 Edge`
+
+```cpp
+#include "spi.h"
+
+#include <librm.hpp>
+
+rm::device::WS2812Led ws2812{hspi6};
+
+// 在周期任务中把 RgbLedController 输出喂给 WS2812
+auto [r, g, b] = led_controller.Update();
+ws2812.SetColor(r, g, b);
+```

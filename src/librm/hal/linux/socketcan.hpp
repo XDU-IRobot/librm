@@ -43,8 +43,8 @@
 #include <sys/socket.h>
 #include <unistd.h>
 
-#include "librm/core/traits.hpp"
-#include "librm/device/can_device.hpp"
+#include "librm/traits.hpp"
+#include "librm/device/portable/can_device.hpp"
 #include "librm/hal/can_interface.hpp"
 
 namespace rm::hal::linux_ {

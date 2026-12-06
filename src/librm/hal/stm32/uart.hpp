@@ -46,8 +46,8 @@
 
 #include "librm/hal/serial_interface.hpp"
 #include "librm/hal/stm32/helper_macro.hpp"
-#include "librm/core/exception.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/exception.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::hal::stm32 {
 

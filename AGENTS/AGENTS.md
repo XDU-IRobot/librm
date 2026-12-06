@@ -55,11 +55,15 @@
 
 - librm 整合有 ETL（Embedded Template Library）作为轻量级的 STL 替代方案，提供了常用的数据结构（vector/map/string 等）和算法支持。实现任何功能时先检查 ETL 是否已有对应的实现，避免重复造轮子。
 
+- 永远假设代码是给不了解项目的陌生人读的，写注释时不要假设读者知道你在想什么、做什么、为什么这么做，也就是，不能需要上下文才能读懂一段注释。举例：
+
 ## 项目架构
 
 ```
-rm::core::    — 类型别名、Trait、异常、时间（平台无关）
+librm/*.hpp   — 跨平台基础类型与工具（typedefs、traits、exception、time、thread_pool），对应命名空间 rm
 rm::hal::     — 外设抽象接口 + 各平台实现
 rm::device::  — 设备驱动（电机、传感器、遥控、裁判系统）
 rm::modules:: — 算法模块（PID、AHRS、运动学、滤波器…）
 ```
+
+`device/stm32/` 下的驱动直接操作 CubeMX 生成的 HAL 句柄（目前是 BMI088、IST8310、WS2812Led），不提供跨平台抽象，只在 STM32 构建里编译。跨平台设备统一放在 `device/portable/`。

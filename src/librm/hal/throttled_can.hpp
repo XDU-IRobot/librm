@@ -36,8 +36,8 @@
 
 #include <etl/pseudo_moving_average.h>
 
-#include "librm/core/exception.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/exception.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/hal/can_interface.hpp"
 #include "librm/modules/throttled_prio_queue.hpp"
 

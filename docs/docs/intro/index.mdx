@@ -11,7 +11,7 @@ import match26Revival from "./assets/26.jpg";
 
 # 简介
 
-librm 是西安电子科技大学 IRobot 战队开发的 Robomaster 嵌入式电控框架，提供 STM32 和 Linux 上的外设封装、设备驱动与控制算法。它把通信、协议解析和常用控制模块整理在一起，方便开发者把时间花在机器人的控制逻辑上。说得直接一点，就是省事好用。
+librm 是西安电子科技大学 IRobot 战队开发的 Robomaster 嵌入式电控框架，提供 STM32 和 Linux 上的外设封装、设备驱动与控制算法。它把通信、协议解析和常用控制模块整理在一起，方便开发者把时间花在机器人的控制逻辑上。我觉得可以称之为 **“电控infra”**！
 
 一台性能优异的机器人离不开大量花在尝试控制方案、调试算法、优化参数上的时间，但在此之前，开发者往往要花费大量时间在与控制逻辑无关的工作上：查手册、配外设、处理协议、移植驱动、写离线检测、等等。
 
@@ -113,7 +113,7 @@ while (true) {
     pid.Update(target_rpm, motor.rpm());            // 速度闭环
     motor.SetCurrent(pid.out());                    // 电流输出
     rm::device::DjiMotorBase::SendCommand();        // 发送 CAN 帧
-    rm::core::SleepMs(1);
+    rm::SleepMs(1);
 }
 ```
 

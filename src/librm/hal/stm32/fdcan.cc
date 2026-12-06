@@ -33,7 +33,7 @@
 #include <etl/string.h>
 #include <etl/string_stream.h>
 
-#include "librm/device/can_device.hpp"
+#include "librm/device/portable/can_device.hpp"
 #include "librm/hal/stm32/helper_macro.hpp"
 
 namespace rm::hal::stm32 {

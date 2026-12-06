@@ -31,8 +31,8 @@
 #include "librm/hal/stm32/hal.hpp"
 #if defined(HAL_SPI_MODULE_ENABLED) && defined(HAL_GPIO_MODULE_ENABLED)
 
-#include "librm/core/traits.hpp"
-#include "librm/core/typedefs.hpp"
+#include "librm/traits.hpp"
+#include "librm/typedefs.hpp"
 #include "librm/hal/can_interface.hpp"
 
 namespace rm::hal::stm32 {

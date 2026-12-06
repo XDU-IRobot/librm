@@ -34,7 +34,7 @@
 
 #include <etl/priority_queue.h>
 
-#include "librm/core/typedefs.hpp"
+#include "librm/typedefs.hpp"
 
 namespace rm::modules {
 
