@@ -337,7 +337,7 @@ class QuadOmniChassis {
    * @param max_wheel_speed 轮缘线速度绝对值上限 (m/s)
    * @pre 上限为有限非负数
    */
-  auto ForwardLimited(f32 vx, f32 vy, f32 wz, f32 max_wheel_speed = 5.0f ) {
+  auto ForwardLimited(f32 vx, f32 vy, f32 wz, f32 max_wheel_speed = 5.0f) {
     Forward(vx, vy, wz);
     const f32 peak_speed = max_({std::abs(forward_result_.lf_speed), std::abs(forward_result_.rf_speed),
                                  std::abs(forward_result_.lr_speed), std::abs(forward_result_.rr_speed)});
@@ -361,8 +361,10 @@ class QuadOmniChassis {
   auto Inverse(f32 lf_angular_speed, f32 rf_angular_speed, f32 lr_angular_speed, f32 rr_angular_speed) {
     const f32 translation_scale = wheel_radius_ * (kInvSqrt2 / 2.f);
     const f32 rotation_scale = wheel_radius_ / (4.f * chassis_radius_);
-    inverse_result_.vx = (lf_angular_speed + rf_angular_speed - lr_angular_speed - rr_angular_speed) * translation_scale;
-    inverse_result_.vy = (lf_angular_speed - rf_angular_speed + lr_angular_speed - rr_angular_speed) * translation_scale;
+    inverse_result_.vx =
+        (lf_angular_speed + rf_angular_speed - lr_angular_speed - rr_angular_speed) * translation_scale;
+    inverse_result_.vy =
+        (lf_angular_speed - rf_angular_speed + lr_angular_speed - rr_angular_speed) * translation_scale;
     inverse_result_.wz = (lf_angular_speed + rf_angular_speed + lr_angular_speed + rr_angular_speed) * rotation_scale;
     return inverse_result_;
   }
