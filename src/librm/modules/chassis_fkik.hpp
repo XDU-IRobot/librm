@@ -28,6 +28,7 @@
 #ifndef LIBRM_MODULES_CHASSIS_FKIK_HPP
 #define LIBRM_MODULES_CHASSIS_FKIK_HPP
 
+#include <cassert>
 #include <cmath>
 #include <initializer_list>
 
@@ -295,57 +296,83 @@ class TriSteeringChassis {
 };
 
 /**
- * @brief 四全向轮底盘
+ * @brief 四全向轮底盘运动学，四轮对称布置，驱动方向沿旋转圆的切线
+ * @note vx 向右、vy 向前，wz 从上往下看顺时针为正。四轮等速正转时底盘顺时针自转。
  */
 class QuadOmniChassis {
  public:
-  QuadOmniChassis() = default;
-  ~QuadOmniChassis() = default;
+  /**
+   * @param chassis_radius 旋转中心到轮心的距离 (m)
+   * @param wheel_radius 轮子的有效滚动半径 (m)
+   * @pre 两个半径均为有限正数
+   */
+  QuadOmniChassis(f32 chassis_radius, f32 wheel_radius) : chassis_radius_(chassis_radius), wheel_radius_(wheel_radius) {
+    assert(chassis_radius_ > 0.f);
+    assert(wheel_radius_ > 0.f);
+  }
 
   /**
-   * @param vx    x轴方向的速度
-   * @param vy    y轴方向的速度
-   * @param wz    z轴方向的角速度
+   * @brief 由底盘速度解算四轮轮缘线速度 (m/s)
+   * @param vx x 方向线速度 (m/s)
+   * @param vy y 方向线速度 (m/s)
+   * @param wz 自转角速度 (rad/s)
    */
-  auto Forward(f32 vx, f32 vy, f32 wz, bool normalize = false) {
-    forward_result_.lf_speed = vx + vy + wz;
-    forward_result_.rf_speed = vx - vy + wz;
-    forward_result_.lr_speed = -vx + vy + wz;
-    forward_result_.rr_speed = -vx - vy + wz;
-    if (normalize) {
-      const f32 max_speed = max_({std::abs(forward_result_.lf_speed), std::abs(forward_result_.rf_speed),
-                                  std::abs(forward_result_.lr_speed), std::abs(forward_result_.rr_speed)});
-      if (max_speed > 1) {
-        forward_result_.lf_speed /= max_speed;
-        forward_result_.rf_speed /= max_speed;
-        forward_result_.lr_speed /= max_speed;
-        forward_result_.rr_speed /= max_speed;
-      }
-    }
+  auto Forward(f32 vx, f32 vy, f32 wz) {
+    const f32 diagonal_sum = (vx + vy) * kInvSqrt2;
+    const f32 diagonal_diff = (vx - vy) * kInvSqrt2;
+    const f32 rotation_speed = chassis_radius_ * wz;
 
+    forward_result_.lf_speed = diagonal_sum + rotation_speed;
+    forward_result_.rf_speed = diagonal_diff + rotation_speed;
+    forward_result_.lr_speed = -diagonal_diff + rotation_speed;
+    forward_result_.rr_speed = -diagonal_sum + rotation_speed;
     return forward_result_;
   }
 
   /**
-   * @param lf_speed    左前轮速度
-   * @param rf_speed    右前轮速度
-   * @param lr_speed    左后轮速度
-   * @param rr_speed    右后轮速度
+   * @brief 解算四轮轮缘线速度，超限时四轮同比缩放
+   * @param vx x 方向线速度 (m/s)
+   * @param vy y 方向线速度 (m/s)
+   * @param wz 自转角速度 (rad/s)
+   * @param max_wheel_speed 轮缘线速度绝对值上限 (m/s)
+   * @pre 上限为有限非负数
    */
-  auto Inverse(f32 lf_speed, f32 rf_speed, f32 lr_speed, f32 rr_speed) {
-    inverse_result_.vx = (lf_speed + rf_speed - lr_speed - rr_speed) / 4;
-    inverse_result_.vy = (-lf_speed + rf_speed - lr_speed + rr_speed) / 4;
-    inverse_result_.wz = (lf_speed + rf_speed + lr_speed + rr_speed) / 4;
-    // normalize
-    f32 max_speed = max_({std::abs(inverse_result_.vx), std::abs(inverse_result_.vy), std::abs(inverse_result_.wz)});
-    if (max_speed > 1) {
-      inverse_result_.vx /= max_speed;
-      inverse_result_.vy /= max_speed;
-      inverse_result_.wz /= max_speed;
+  auto ForwardLimited(f32 vx, f32 vy, f32 wz, f32 max_wheel_speed = 5.0f ) {
+    Forward(vx, vy, wz);
+    const f32 peak_speed = max_({std::abs(forward_result_.lf_speed), std::abs(forward_result_.rf_speed),
+                                 std::abs(forward_result_.lr_speed), std::abs(forward_result_.rr_speed)});
+    if (peak_speed > max_wheel_speed) {
+      const f32 scale = max_wheel_speed / peak_speed;
+      forward_result_.lf_speed *= scale;
+      forward_result_.rf_speed *= scale;
+      forward_result_.lr_speed *= scale;
+      forward_result_.rr_speed *= scale;
     }
+    return forward_result_;
+  }
 
+  /**
+   * @brief 由四轮轮轴角速度反推底盘线速度 (m/s) 和自转角速度 (rad/s)
+   * @param lf_angular_speed 左前轮轴角速度 (rad/s)
+   * @param rf_angular_speed 右前轮轴角速度 (rad/s)
+   * @param lr_angular_speed 左后轮轴角速度 (rad/s)
+   * @param rr_angular_speed 右后轮轴角速度 (rad/s)
+   */
+  auto Inverse(f32 lf_angular_speed, f32 rf_angular_speed, f32 lr_angular_speed, f32 rr_angular_speed) {
+    const f32 translation_scale = wheel_radius_ * (kInvSqrt2 / 2.f);
+    const f32 rotation_scale = wheel_radius_ / (4.f * chassis_radius_);
+    inverse_result_.vx = (lf_angular_speed + rf_angular_speed - lr_angular_speed - rr_angular_speed) * translation_scale;
+    inverse_result_.vy = (lf_angular_speed - rf_angular_speed + lr_angular_speed - rr_angular_speed) * translation_scale;
+    inverse_result_.wz = (lf_angular_speed + rf_angular_speed + lr_angular_speed + rr_angular_speed) * rotation_scale;
     return inverse_result_;
   }
+
+  /// 将轮缘线速度 (m/s) 换算为轮轴角速度 (rad/s)
+  f32 WheelLinearToAngular(f32 linear_speed) const { return linear_speed / wheel_radius_; }
+
+  /// 将轮轴角速度 (rad/s) 换算为轮缘线速度 (m/s)
+  f32 WheelAngularToLinear(f32 angular_speed) const { return angular_speed * wheel_radius_; }
+
   auto forward_result() const { return forward_result_; }
   auto inverse_result() const { return inverse_result_; }
 
@@ -355,6 +382,11 @@ class QuadOmniChassis {
   struct {
     f32 lf_speed, rf_speed, lr_speed, rr_speed;
   } forward_result_{};
+
+ private:
+  static constexpr f32 kInvSqrt2 = 0.7071067811865475f;
+  f32 chassis_radius_;  ///< 旋转中心到轮心的距离 (m)
+  f32 wheel_radius_;    ///< 轮子的有效滚动半径 (m)
 };
 
 }  // namespace rm::modules

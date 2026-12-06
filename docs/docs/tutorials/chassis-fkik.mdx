@@ -286,98 +286,54 @@ struct {
 
 ## 四全向轮底盘 QuadOmniChassis
 
-### 正运动学解算
+适用于四轮以 45° 对称安装且驱动方向沿旋转圆切线的底盘。车体系中 `vx` 向右为正，`vy` 向前为正，`wz` 从上往下看顺时针为正。四轮等速正转时底盘顺时针自转。电机指令和反馈的正负按实际安装方向映射。
+
+| 单独施加的正速度 | 左前 `lf` | 右前 `rf` | 左后 `lr` | 右后 `rr` |
+| --- | --- | --- | --- | --- |
+| `vx` 向右 | + | + | − | − |
+| `vy` 向前 | + | − | + | − |
+| `wz` 顺时针 | + | + | + | + |
+
+### 底盘速度解算轮速
 
 ```cpp
 #include <librm.hpp>
 
-// 初始化一次：在平台外设初始化后执行，保留对象供后续周期使用
-rm::modules::QuadOmniChassis chassis;
+// 两个半径均使用实车数据，单位为米。
+rm::modules::QuadOmniChassis chassis(chassis_radius, wheel_radius);
 
-// 放入循环中：每个周期执行一次，调用周期应与采样率及 dt 一致
-float vx = GetTargetVx();
-float vy = GetTargetVy();
-float wz = GetTargetWz();
+// vx、vy 为 m/s，wz 为 rad/s。上限 max_wheel_speed 为 m/s。
+auto wheels = chassis.ForwardLimited(vx, vy, wz, max_wheel_speed);
+// 需要直接解算时，调用 chassis.Forward(vx, vy, wz)。
 
-// 正运动学解算
-// normalize = true: 当最大轮速超过1时，按比例缩放所有轮速
-auto result = chassis.Forward(vx, vy, wz, true);
-
-SetWheelSpeed(LF, result.lf_speed);
-SetWheelSpeed(RF, result.rf_speed);
-SetWheelSpeed(LR, result.lr_speed);
-SetWheelSpeed(RR, result.rr_speed);
-
-
+float lf_axle_speed = chassis.WheelLinearToAngular(wheels.lf_speed);  // rad/s
 ```
 
-### 逆运动学解算
+若速度环使用电机侧角速度，以电机轴转速除以轮轴转速定义减速比。下发目标时将轮轴角速度乘以减速比，处理反馈时将电机轴角速度除以减速比。
 
-从轮速反推底盘速度：
+### 轮速反推底盘速度
 
 ```cpp
-#include <librm.hpp>
-
-void CalculateChassisVelocity() {
-  rm::modules::QuadOmniChassis chassis;
-
-  // 获取四个轮子的当前速度
-  float lf_speed = GetWheelSpeed(LF);
-  float rf_speed = GetWheelSpeed(RF);
-  float lr_speed = GetWheelSpeed(LR);
-  float rr_speed = GetWheelSpeed(RR);
-
-  // 逆运动学解算
-  auto result = chassis.Inverse(lf_speed, rf_speed, lr_speed, rr_speed);
-
-  // 获取底盘速度
-  float vx = result.vx;  // 左右速度
-  float vy = result.vy;  // 前后速度
-  float wz = result.wz;  // 旋转角速度
-}
+// 直接传入四个轮轴角速度 (rad/s)。
+auto velocity = chassis.Inverse(lf_axle_speed, rf_axle_speed, lr_axle_speed, rr_axle_speed);
+// velocity.vx、velocity.vy 为 m/s，velocity.wz 为 rad/s。
 ```
 
 ### API 参考
 
-#### 构造函数
-
-```cpp
-QuadOmniChassis();  // 默认构造函数
-```
-
-#### 主要方法
-
-| 方法                                                                   | 说明                             |
-| ---------------------------------------------------------------------- | -------------------------------- |
-| `auto Forward(f32 vx, f32 vy, f32 wz, bool normalize = false)`         | 正运动学解算，返回四个轮子的速度 |
-| `auto Inverse(f32 lf_speed, f32 rf_speed, f32 lr_speed, f32 rr_speed)` | 逆运动学解算，返回底盘速度       |
-| `auto forward_result()`                                                | 获取最近一次正运动学解算结果     |
-| `auto inverse_result()`                                                | 获取最近一次逆运动学解算结果     |
-
-#### 正运动学返回值结构
-
-```cpp
-struct {
-  f32 lf_speed;  // 左前轮速度
-  f32 rf_speed;  // 右前轮速度
-  f32 lr_speed;  // 左后轮速度
-  f32 rr_speed;  // 右后轮速度
-};
-```
-
-#### 逆运动学返回值结构
-
-```cpp
-struct {
-  f32 vx;  // 左右速度
-  f32 vy;  // 前后速度
-  f32 wz;  // 旋转角速度
-};
-```
+| 方法 | 说明 |
+| --- | --- |
+| `QuadOmniChassis(chassis_radius, wheel_radius)` | 传入旋转中心到轮心的距离及轮子的有效滚动半径，两者均为有限正数 |
+| `Forward(vx, vy, wz)` | 返回 `lf_speed`、`rf_speed`、`lr_speed`、`rr_speed`，单位为 m/s |
+| `ForwardLimited(vx, vy, wz, max_wheel_speed)` | 轮缘线速度超限时同比缩放。上限为 0 时四轮停止 |
+| `Inverse(lf_angular_speed, rf_angular_speed, lr_angular_speed, rr_angular_speed)` | 接收轮轴角速度 (rad/s)，返回底盘线速度 (m/s) 和自转角速度 (rad/s) |
+| `WheelLinearToAngular(linear_speed)` | 轮缘线速度 (m/s) 换算为轮轴角速度 (rad/s) |
+| `WheelAngularToLinear(angular_speed)` | 轮轴角速度 (rad/s) 换算为轮缘线速度 (m/s) |
+| `forward_result()`、`inverse_result()` | 获取各自最近一次解算的结果 |
 
 ## 坐标系约定
 
-所有底盘运动学解算器使用统一的坐标系约定：
+本页底盘的速度方向约定如下。
 
 - **vx**：左右方向速度，向右为正
 - **vy**：前后方向速度，向前为正
@@ -408,6 +364,6 @@ struct {
 :::tip
 
 - 对于舵轮底盘，强烈推荐使用 180 度模式，可以显著加快舵的响应速度
-- 四全向轮底盘的 `normalize` 参数适用于输入已归一化的场景
+- 四全向轮底盘可用 `ForwardLimited` 按轮缘线速度上限等比例缩放四轮目标
 - 三舵轮底盘 360 度模式与 180 度模式可根据实际需求选择，180 度模式可显著加快舵的响应速度
   :::
