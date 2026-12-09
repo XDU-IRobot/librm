@@ -49,7 +49,9 @@ static BxCan *bxcan_instances[2] = {nullptr, nullptr};
 __attribute__((always_inline)) static inline int GetCanIndex(CAN_HandleTypeDef *hcan) {
   const auto instance = reinterpret_cast<uintptr_t>(hcan->Instance);
   if (instance == CAN1_BASE) return 0;
+#ifndef STM32F1  // F1系列只有一个CAN
   if (instance == CAN2_BASE) return 1;
+#endif
   return -1;
 }
 
@@ -120,6 +122,9 @@ void BxCan::SetFilter(u16 id, u16 mask) {
   can_filter_st.FilterMaskIdHigh = mask >> 8;
   can_filter_st.FilterMaskIdLow = mask;
   can_filter_st.FilterFIFOAssignment = CAN_RX_FIFO0;
+#ifdef STM32F1
+  can_filter_st.FilterBank = 0;  // F1系列只有一个CAN
+#else
   if (reinterpret_cast<u32>(hcan_->Instance) == CAN1_BASE) {
     // 如果是CAN1
     can_filter_st.FilterBank = 0;
@@ -128,6 +133,7 @@ void BxCan::SetFilter(u16 id, u16 mask) {
     can_filter_st.SlaveStartFilterBank = 14;
     can_filter_st.FilterBank = 14;
   }
+#endif
   LIBRM_STM32_HAL_ASSERT(HAL_CAN_ConfigFilter(hcan_, &can_filter_st));
 }
 

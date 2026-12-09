@@ -43,6 +43,9 @@
 #elif defined(STM32F427xx) && __has_include("stm32f427xx.h") && __has_include("stm32f4xx_hal.h")
 #include "stm32f427xx.h"
 #include "stm32f4xx_hal.h"
+#elif defined(STM32F103xB) && __has_include("stm32f103xb.h") && __has_include("stm32f1xx_hal.h")
+#include "stm32f103xb.h"
+#include "stm32f1xx_hal.h"
 #endif
 
 #endif  // LIBRM_HAL_STM32_HAL_HPP
