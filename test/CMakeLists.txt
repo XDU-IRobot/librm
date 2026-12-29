@@ -26,6 +26,7 @@ add_executable(librm_tests
   trajectory_limiter.cc
   keyboard_handler.cc
   pid.cc
+  vt03.cc
 )
 
 target_link_libraries(librm_tests PRIVATE
