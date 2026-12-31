@@ -102,7 +102,11 @@ class VT03 : public Device {
         if (data == kSof[1]) {
           deserialize_fsm_state_ = DeserializeFsmState::kCrc16;
           valid_data_so_far_[valid_data_so_far_idx_++] = data;
+        } else if (data == kSof[0]) {
+          valid_data_so_far_[0] = data;
+          valid_data_so_far_idx_ = 1;
         } else {
+          deserialize_fsm_state_ = DeserializeFsmState::kSof0;
           valid_data_so_far_idx_ = 0;
         }
         break;
@@ -111,6 +115,8 @@ class VT03 : public Device {
       case DeserializeFsmState::kCrc16: {
         if (valid_data_so_far_idx_ < kFrameLength) {
           valid_data_so_far_[valid_data_so_far_idx_++] = data;
+        }
+        if (valid_data_so_far_idx_ < kFrameLength) {
           break;
         }
         deserialize_fsm_state_ = DeserializeFsmState::kSof0;
