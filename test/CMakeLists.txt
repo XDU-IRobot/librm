@@ -27,6 +27,7 @@ add_executable(librm_tests
   keyboard_handler.cc
   pid.cc
   vt03.cc
+  dji_motor.cc
 )
 
 target_link_libraries(librm_tests PRIVATE
